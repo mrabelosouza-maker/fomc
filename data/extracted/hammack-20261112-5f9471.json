@@ -1,0 +1,83 @@
+{
+  "speech_id": "hammack-20261112-5f9471",
+  "member_id": "hammack",
+  "title": "Ohio State Fisher College Conversation (Columbus): Need a Restrictive Stance via Smaller, Steadier Hikes",
+  "date": "2026-11-12",
+  "url": "https://www.clevelandfed.org/",
+  "source": "cleveland",
+  "non_policy": false,
+  "summary": "In a moderated conversation with Ohio State business students two days after the hot October CPI (manual transcript), Hammack restates her tightening case: the employment side is a 'good check mark' with unemployment at 4.1%, while inflation has missed for nearly six years, has stalled and is now 'moving in the wrong direction'. She separates the supply shocks (tariffs, the Iran war/energy) from 'real demand pressures' from the AI buildout, which monetary policy is 'well equipped' to address, flags secondary energy effects in airfares and freight and a broadening of price pressures, and concludes 'we need to move to a restrictive stance of policy'. Asked about a 50 bp hike in December, she keeps an open mind but prefers 'more frequent, smaller rises', with larger moves only if the Fed gets behind the curve, which she says it is not today; financial conditions are 'supportive of growth' and she rejects AI issuance crowding out as the main driver of higher yields. Versus the Nov. 5 Zurich remarks (+4.0), the path and cadence are unchanged; new are the explicit AI-demand diagnosis, the secondary-effects argument against looking through energy, and the first framing of 50 bp as a contingency, not her base case.",
+  "key_quotes": [
+    {
+      "quote": "My expectations are that we need to move to a restrictive stance of policy to help bring inflation back down to that 2% objective, which is critically important.",
+      "context": "Opening policy answer: current stance not restrictive, tightening path.",
+      "dimension": "policy_stance_read"
+    },
+    {
+      "quote": "My view is that if we go steadily in smaller increments, more frequent, smaller rises, it's easier for businesses and households to manage around that.",
+      "context": "Answer to an audience question on a possible 50 bp hike in December.",
+      "dimension": "composite_hawk_dove"
+    },
+    {
+      "quote": "But if we get behind the curve, and I don't think we're behind the curve today, but if we get behind the curve, then that might be something that we need to consider.",
+      "context": "Larger moves are a contingency, not the base case.",
+      "dimension": "composite_hawk_dove"
+    },
+    {
+      "quote": "That to me is something that monetary policy is well equipped to deal with those demand side pressures.",
+      "context": "Distinguishing AI-buildout demand pressure from tariff and energy supply shocks.",
+      "dimension": "inflation_conviction"
+    }
+  ],
+  "llm_scores": {
+    "composite_hawk_dove": 4.0,
+    "mandate_weight": 4.5,
+    "inflation_conviction": 4.5,
+    "labor_concern": 1.0,
+    "policy_stance_read": 1.0,
+    "near_term_bias": {
+      "direction": "hike",
+      "pace": "gradual"
+    },
+    "theme_flags": [
+      "ai_productivity",
+      "housing",
+      "fed_independence"
+    ]
+  },
+  "drivers": {
+    "oil_war": {
+      "intensity": 2,
+      "push": "hawkish"
+    },
+    "underlying_inflation": {
+      "intensity": 3,
+      "push": "hawkish"
+    },
+    "tariffs": {
+      "intensity": 1,
+      "push": "neutral"
+    },
+    "labor_market": {
+      "intensity": 2,
+      "push": "neutral"
+    },
+    "growth_demand": {
+      "intensity": 3,
+      "push": "hawkish"
+    },
+    "other": {
+      "intensity": 2,
+      "push": "hawkish"
+    }
+  },
+  "extractor_model": "claude-opus-5-5",
+  "extracted_at": "2026-12-10T00:00:00Z",
+  "rubric_version": "1.0",
+  "tone_score": {
+    "net_tone": 0.0503,
+    "hawk_hits": 12,
+    "dove_hits": 6,
+    "tokens": 9889
+  }
+}

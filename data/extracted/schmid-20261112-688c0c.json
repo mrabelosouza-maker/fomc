@@ -1,0 +1,78 @@
+{
+  "speech_id": "schmid-20261112-688c0c",
+  "member_id": "schmid",
+  "title": "Affordable Housing Finance Forum (Kansas City): Housing Costs, Challenges and Opportunities",
+  "date": "2026-11-12",
+  "url": "https://www.kansascityfed.org/speeches/housing-costs-challenges-and-opportunities/",
+  "source": "kansascity",
+  "non_policy": true,
+  "summary": "Prepared remarks at the KC Fed's affordable housing finance forum on the supply-side cost of providing housing: aging construction workforce and lower immigration, competition for tradespeople from the AI, energy and manufacturing buildout, material costs (including tariffs), zoning and permitting delays, and productivity opportunities from factory-built housing, gentle density and AI-assisted permitting. The only monetary-policy content is a statement that the policy rate targets economy-wide inflation rather than any one sector, plus the observation that much of the rise in longer-term rates reflects factors beyond monetary policy such as AI investment. There is no read on current inflation, the labor market, the stance or the rate path, so it is classified as non-policy (community development/housing); his policy stance in the base remains the Nov. 10 Houston fireside chat ('fairly accommodative').",
+  "key_quotes": [
+    {
+      "quote": "On one hand, our price-stability mandate requires that we set the policy rate to control economy-wide inflation rather than favor one sector over others.",
+      "context": "Answer to the rhetorical question of whether the Fed can help housing via rates; the only policy-framework reference.",
+      "dimension": "non_policy"
+    },
+    {
+      "quote": "Much of the recent increase in longer-term interest rates appears to reflect factors beyond monetary policy, such as the extraordinary expansion of investment in artificial intelligence.",
+      "context": "Explaining higher land and construction loan costs for builders.",
+      "dimension": "non_policy"
+    },
+    {
+      "quote": "My central point is straightforward: Over time, making housing more affordable will require finding ways to produce it more efficiently.",
+      "context": "Thesis of the speech: a structural productivity agenda for housing.",
+      "dimension": "non_policy"
+    }
+  ],
+  "llm_scores": {
+    "composite_hawk_dove": null,
+    "mandate_weight": null,
+    "inflation_conviction": null,
+    "labor_concern": null,
+    "policy_stance_read": null,
+    "near_term_bias": {
+      "direction": "unclear",
+      "pace": "n/a"
+    },
+    "theme_flags": [
+      "housing",
+      "ai_productivity",
+      "immigration"
+    ]
+  },
+  "drivers": {
+    "oil_war": {
+      "intensity": 0,
+      "push": "neutral"
+    },
+    "underlying_inflation": {
+      "intensity": 0,
+      "push": "neutral"
+    },
+    "tariffs": {
+      "intensity": 1,
+      "push": "neutral"
+    },
+    "labor_market": {
+      "intensity": 1,
+      "push": "neutral"
+    },
+    "growth_demand": {
+      "intensity": 1,
+      "push": "neutral"
+    },
+    "other": {
+      "intensity": 1,
+      "push": "neutral"
+    }
+  },
+  "extractor_model": "claude-opus-5-5",
+  "extracted_at": "2026-12-10T00:00:00Z",
+  "rubric_version": "1.0",
+  "tone_score": {
+    "net_tone": -0.0201,
+    "hawk_hits": 1,
+    "dove_hits": 2,
+    "tokens": 2474
+  }
+}

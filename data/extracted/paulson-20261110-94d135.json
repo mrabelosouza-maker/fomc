@@ -1,0 +1,82 @@
+{
+  "speech_id": "paulson-20261110-94d135",
+  "member_id": "paulson",
+  "title": "81st Annual Field Meeting Capstone: Skipping a Meeting Is Pace, Not Direction; Further Gradual Tightening Appropriate",
+  "date": "2026-11-10",
+  "url": "https://www.philadelphiafed.org/the-economy/monetary-policy/261110-81st-annual-field-meeting-capstone-speech",
+  "source": "philadelphia",
+  "non_policy": false,
+  "summary": "In her first remarks after the October hold, Paulson frames the pause as 'a matter of pace, not direction' and says 'there is likely more work to do', with 'further gradual tightening' appropriate for now; policy 'needs to be somewhat restrictive' to bring inflation back to 2%. Versus her September 24 fintech remarks, the forward lean firms from a conditional 'some modest further tightening may be warranted' to an unconditional base case of more hikes, and she adds three explicit triggers for moving faster (inflation expectations drifting up, wage pressures building, underlying inflation rising), none of which she sees yet. The inflation read is unchanged in substance: headline PCE at 3.6% has 'gotten worse', underlying inflation is 'stuck between 2.5 and 3 percent' and 'isn't just about factors that will go away on their own'; tariffs are fading, while energy (gas +35%, diesel +60% with knock-on effects into services) and AI demand remain upside pressures. Growth is strong and broader than AI and the labor market has strengthened in 2026, so labor is no reason to hold back; the dovish counterweight is the case for gradualism, citing time for households and community banks to adjust and recent swings in stocks and oil that could make wealth-driven consumption, and then the labor market, less durable.",
+  "key_quotes": [
+    {
+      "quote": "Let me be clear: Skipping a meeting is a matter of pace, not direction. There is likely more work to do.",
+      "context": "After saying she supported both the September hike and the October hold.",
+      "dimension": "composite_hawk_dove"
+    },
+    {
+      "quote": "I continue to believe monetary policy needs to be somewhat restrictive to bring inflation back to 2 percent.",
+      "context": "Opening of the monetary-policy section; implies policy is not yet where it needs to be.",
+      "dimension": "policy_stance_read"
+    },
+    {
+      "quote": "Underlying inflation is above target, and it hasn't come down. That tells me that elevated inflation isn't just about factors that will go away on their own.",
+      "context": "Conclusion of her review of underlying-inflation measures (stuck at 2.5-3%).",
+      "dimension": "inflation_conviction"
+    },
+    {
+      "quote": "I would want to act more quickly if inflation expectations drift up, if wage pressures build, or if underlying inflation moves higher.",
+      "context": "Conditions under which she would abandon gradualism; she says she is not seeing them now.",
+      "dimension": "near_term_bias"
+    }
+  ],
+  "llm_scores": {
+    "composite_hawk_dove": 3.0,
+    "mandate_weight": 3.5,
+    "inflation_conviction": 4.0,
+    "labor_concern": 1.0,
+    "policy_stance_read": 1.0,
+    "near_term_bias": {
+      "direction": "hike",
+      "pace": "gradual"
+    },
+    "theme_flags": [
+      "tariffs",
+      "ai_productivity"
+    ]
+  },
+  "drivers": {
+    "oil_war": {
+      "intensity": 2,
+      "push": "hawkish"
+    },
+    "underlying_inflation": {
+      "intensity": 3,
+      "push": "hawkish"
+    },
+    "tariffs": {
+      "intensity": 1,
+      "push": "neutral"
+    },
+    "labor_market": {
+      "intensity": 2,
+      "push": "neutral"
+    },
+    "growth_demand": {
+      "intensity": 3,
+      "push": "hawkish"
+    },
+    "other": {
+      "intensity": 2,
+      "push": "dovish"
+    }
+  },
+  "extractor_model": "claude-opus-5-5",
+  "extracted_at": "2026-12-10T00:00:00Z",
+  "rubric_version": "1.0",
+  "tone_score": {
+    "net_tone": 0.2471,
+    "hawk_hits": 10,
+    "dove_hits": 1,
+    "tokens": 1638
+  }
+}

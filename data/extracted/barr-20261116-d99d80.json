@@ -1,0 +1,72 @@
+{
+  "speech_id": "barr-20261116-d99d80",
+  "member_id": "barr",
+  "title": "ACM AI in Finance Conference (Milan): Financial Stability Implications of AI",
+  "date": "2026-11-16",
+  "url": "https://www.federalreserve.gov/newsevents/speech/barr20261116a.htm",
+  "source": "board",
+  "non_policy": true,
+  "summary": "Speech on the financial-stability implications of AI, built on the Fed's November Financial Stability Report: the sustainability of the AI investment boom and low equity premium, leverage in data-center financing ('advanced computing debt', circular financing, off-balance-sheet obligations) that could amplify a repricing, AI in wholesale trading, cybersecurity, and consumer/investor protection. He explicitly declines to comment on market levels and gives no read on inflation, the stance or the rate path, so it is non-policy; the only macro link is that a large AI repricing could lower output growth via investment and wealth effects. Nothing here revises his Sep 29 Detroit message (+3.5).",
+  "key_quotes": [
+    {
+      "quote": "I should issue the usual disclaimer here that policymakers on the Federal Reserve Board do not target levels of financial markets.",
+      "context": "Opening of the AI investment boom section, after recent market volatility.",
+      "dimension": "non_policy"
+    },
+    {
+      "quote": "In the case of a significant repricing of AI investments, stress from these three aspects of AI financing could amplify the repricing of AI investments.",
+      "context": "Leverage in the data-center buildout, per the November FSR.",
+      "dimension": "non_policy"
+    }
+  ],
+  "llm_scores": {
+    "composite_hawk_dove": null,
+    "mandate_weight": null,
+    "inflation_conviction": null,
+    "labor_concern": null,
+    "policy_stance_read": null,
+    "near_term_bias": {
+      "direction": "unclear",
+      "pace": "n/a"
+    },
+    "theme_flags": [
+      "ai_productivity",
+      "financial_stability"
+    ]
+  },
+  "drivers": {
+    "oil_war": {
+      "intensity": 0,
+      "push": "neutral"
+    },
+    "underlying_inflation": {
+      "intensity": 0,
+      "push": "neutral"
+    },
+    "tariffs": {
+      "intensity": 0,
+      "push": "neutral"
+    },
+    "labor_market": {
+      "intensity": 0,
+      "push": "neutral"
+    },
+    "growth_demand": {
+      "intensity": 1,
+      "push": "neutral"
+    },
+    "other": {
+      "intensity": 1,
+      "push": "neutral"
+    }
+  },
+  "extractor_model": "claude-opus-5-5",
+  "extracted_at": "2026-12-10T00:00:00Z",
+  "rubric_version": "1.0",
+  "tone_score": {
+    "net_tone": 0.0372,
+    "hawk_hits": 2,
+    "dove_hits": 0,
+    "tokens": 4514
+  }
+}

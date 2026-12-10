@@ -1,0 +1,83 @@
+{
+  "speech_id": "hammack-20261116-fc7e12",
+  "member_id": "hammack",
+  "title": "Bloomberg TV Interview (McKee): Successive Small Hikes, Economy Can Withstand More Restriction",
+  "date": "2026-11-16",
+  "url": "https://www.bloomberg.com/",
+  "source": "cleveland",
+  "non_policy": false,
+  "summary": "In a Bloomberg TV interview with Michael McKee, Hammack keeps the December decision formally open but states her preference to 'move in slow, steady increments, consistently, successively at meetings' to put restriction back, with 50 bp only if the Fed falls behind the curve. She sees inflation broadening (health insurance, airfares, energy- and tariff-related goods, AI data-center spillovers) and growing signs of an inflationary mindset: businesses have exhausted absorption, are passing on costs, accepting price increases and padding prices for unforeseen costs. New versus the Nov. 12 Ohio State conversation (+4.0): she now sees 'emerging signs of labor market tightening' that could mean both sides of the mandate call for more restriction and a higher end destination, says financial conditions are not restraining any investment, AI or non-AI, that the year's rise in yields was necessary, and that her long-run dot is among the highest and probably too low, so 'the economy can withstand more restriction than we have today'. The cadence is unchanged but the destination argument hardens; the score stays at +4.0 because she again rules out a 50 bp base case.",
+  "key_quotes": [
+    {
+      "quote": "My preference has been to move in slow, steady increments, consistently, successively at meetings to make sure we're getting that policy restriction back in the economy to help bring inflation back down to our 2% objective.",
+      "context": "Opening answer on how much tighter policy needs to be ahead of the December meeting.",
+      "dimension": "composite_hawk_dove"
+    },
+    {
+      "quote": "So that says to me that maybe we're seeing some emerging signs of labor market tightening, which is something I want to keep my eye on, because that then could mean that instead of having one side that we're doing well and the other side that we really need to pay our attention to, it could be that both sides are really pointing to that need for more restriction in the economy, and that could change the end destination of where we need to get to.",
+      "context": "New: labor market moving from neutral to a potential reason for a higher terminal rate.",
+      "dimension": "labor_concern"
+    },
+    {
+      "quote": "And what I hear when I'm talking to businesses is that currently financial conditions are not restraining any investment.",
+      "context": "Financial conditions as transmission channel; current stance not restrictive.",
+      "dimension": "policy_stance_read"
+    },
+    {
+      "quote": "So, I think that, you know, what I'm seeing in the economy right now is I think the economy can withstand more restriction than we have today.",
+      "context": "Answer on neutral: one of the higher long-run dots, and probably too low.",
+      "dimension": "policy_stance_read"
+    }
+  ],
+  "llm_scores": {
+    "composite_hawk_dove": 4.0,
+    "mandate_weight": 4.5,
+    "inflation_conviction": 4.5,
+    "labor_concern": 0.5,
+    "policy_stance_read": 0.5,
+    "near_term_bias": {
+      "direction": "hike",
+      "pace": "gradual"
+    },
+    "theme_flags": [
+      "ai_productivity",
+      "r_star",
+      "financial_stability"
+    ]
+  },
+  "drivers": {
+    "oil_war": {
+      "intensity": 1,
+      "push": "hawkish"
+    },
+    "underlying_inflation": {
+      "intensity": 3,
+      "push": "hawkish"
+    },
+    "tariffs": {
+      "intensity": 1,
+      "push": "hawkish"
+    },
+    "labor_market": {
+      "intensity": 2,
+      "push": "hawkish"
+    },
+    "growth_demand": {
+      "intensity": 3,
+      "push": "hawkish"
+    },
+    "other": {
+      "intensity": 3,
+      "push": "hawkish"
+    }
+  },
+  "extractor_model": "claude-opus-5-5",
+  "extracted_at": "2026-12-10T00:00:00Z",
+  "rubric_version": "1.0",
+  "tone_score": {
+    "net_tone": 0.0785,
+    "hawk_hits": 5,
+    "dove_hits": 0,
+    "tokens": 3284
+  }
+}

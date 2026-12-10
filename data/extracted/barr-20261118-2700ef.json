@@ -1,0 +1,74 @@
+{
+  "speech_id": "barr-20261118-2700ef",
+  "member_id": "barr",
+  "title": "NY Fed Community Investment Conference: Appropriate to Raise Rates Further",
+  "date": "2026-11-18",
+  "url": "https://www.federalreserve.gov/newsevents/speech/barr20261118a.htm",
+  "source": "board",
+  "non_policy": false,
+  "summary": "A community-development speech at the New York Fed that opens with a short but explicit outlook-and-policy paragraph. Barr says the economy is strong (low unemployment, solid consumer spending, robust business investment) but inflation is too high and hurting families, so the Fed must bring it back to 2% 'in a timely way', and that if the economy evolves as he forecasts it will be appropriate to raise rates further, subject to incoming data and the balance of risks. Versus Detroit (Sep 29, +3.5, 'further adjustments likely needed'), the message is unchanged in direction but more explicit after the October hold: he now names further rate increases as his base case rather than generic 'adjustments'; no details are given on energy, tariffs, AI prices or r*, so the drivers are thinner than in Detroit. Press coverage (Bloomberg, investinglive) reported the same line; no separate Q&A remarks were found.",
+  "key_quotes": [
+    {
+      "quote": "But inflation is too high, making it hard for American families to make ends meet.",
+      "context": "Outlook paragraph at the start of a community-development speech.",
+      "dimension": "inflation_conviction"
+    },
+    {
+      "quote": "And that's why it is so important for the Fed to bring inflation back down to our target of 2 percent in a timely way.",
+      "context": "Same paragraph; the timeliness condition.",
+      "dimension": "mandate_weight"
+    },
+    {
+      "quote": "If the economy evolves as I currently forecast, I expect it will be appropriate to raise rates further to achieve that goal on behalf of the American people.",
+      "context": "Same paragraph; the rate-path base case, followed by the usual data-dependence caveat.",
+      "dimension": "composite_hawk_dove"
+    }
+  ],
+  "llm_scores": {
+    "composite_hawk_dove": 3.5,
+    "mandate_weight": 3.5,
+    "inflation_conviction": 4,
+    "labor_concern": 0.5,
+    "policy_stance_read": null,
+    "near_term_bias": {
+      "direction": "hike",
+      "pace": "data-dependent"
+    },
+    "theme_flags": []
+  },
+  "drivers": {
+    "oil_war": {
+      "intensity": 0,
+      "push": "neutral"
+    },
+    "underlying_inflation": {
+      "intensity": 3,
+      "push": "hawkish"
+    },
+    "tariffs": {
+      "intensity": 0,
+      "push": "neutral"
+    },
+    "labor_market": {
+      "intensity": 1,
+      "push": "neutral"
+    },
+    "growth_demand": {
+      "intensity": 2,
+      "push": "hawkish"
+    },
+    "other": {
+      "intensity": 0,
+      "push": "neutral"
+    }
+  },
+  "extractor_model": "claude-opus-5-5",
+  "extracted_at": "2026-12-10T00:00:00Z",
+  "rubric_version": "1.0",
+  "tone_score": {
+    "net_tone": 0.0,
+    "hawk_hits": 0,
+    "dove_hits": 0,
+    "tokens": 2015
+  }
+}

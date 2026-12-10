@@ -1,0 +1,76 @@
+{
+  "speech_id": "collins-20261113-f7ecff",
+  "member_id": "collins",
+  "title": "Boston Fed Economic Conference: Opening Remarks on Housing Market Challenges",
+  "date": "2026-11-13",
+  "url": "https://www.bostonfed.org/news-and-events/speeches/2026/observations-on-housing-market-challenges.aspx",
+  "source": "boston",
+  "non_policy": true,
+  "summary": "Opening remarks to the Boston Fed's 70th Economic Conference on housing: affordability, housing's role in business cycles and monetary transmission, the Reserve Banks' research role, construction-sector productivity decline, zoning, and the measurement of shelter inflation and the housing shortage. The only macro content is generic: supply shocks (pandemic, energy, tariffs) raised inflation while faster productivity has recently helped limit some pressures, and tighter policy, though it weighs on housing in the near term, is 'needed at times to ensure price stability'. There is no read on the current outlook, the stance or the December decision, so it is non-policy for reaction-function purposes; her policy views that day came in the separate Bloomberg TV interview (collins-20261113-4215a3).",
+  "key_quotes": [
+    {
+      "quote": "In the near term, the higher interest rates sometimes needed to cool the economy and keep inflation in check can make homes more expensive to buy and to build.",
+      "context": "Generic statement on monetary policy and housing.",
+      "dimension": "non_policy"
+    },
+    {
+      "quote": "More recently, faster productivity growth has helped limit some of the inflationary pressures.",
+      "context": "Only reference to the current inflation dynamics, framed as background for the conference.",
+      "dimension": "non_policy"
+    },
+    {
+      "quote": "However, as I noted earlier, tighter policy is needed at times to ensure price stability, with benefits for the housing market and economy as a whole over the longer run.",
+      "context": "Generic, no current stance or path signal.",
+      "dimension": "non_policy"
+    }
+  ],
+  "llm_scores": {
+    "composite_hawk_dove": null,
+    "mandate_weight": null,
+    "inflation_conviction": null,
+    "labor_concern": null,
+    "policy_stance_read": null,
+    "near_term_bias": {
+      "direction": "unclear",
+      "pace": "n/a"
+    },
+    "theme_flags": [
+      "housing"
+    ]
+  },
+  "drivers": {
+    "oil_war": {
+      "intensity": 1,
+      "push": "neutral"
+    },
+    "underlying_inflation": {
+      "intensity": 0,
+      "push": "neutral"
+    },
+    "tariffs": {
+      "intensity": 1,
+      "push": "neutral"
+    },
+    "labor_market": {
+      "intensity": 0,
+      "push": "neutral"
+    },
+    "growth_demand": {
+      "intensity": 0,
+      "push": "neutral"
+    },
+    "other": {
+      "intensity": 1,
+      "push": "neutral"
+    }
+  },
+  "extractor_model": "claude-opus-5-5",
+  "extracted_at": "2026-12-10T00:00:00Z",
+  "rubric_version": "1.0",
+  "tone_score": {
+    "net_tone": 0.0324,
+    "hawk_hits": 4,
+    "dove_hits": 2,
+    "tokens": 2145
+  }
+}

@@ -1,4 +1,4 @@
 group,n,composite_hawk_dove,mandate_weight,inflation_conviction,labor_concern,policy_stance_read
-voters,12,3.308,3.538,4.0,0.5,1.386
-non_voters,7,3.0,3.5,4.0,0.778,2.094
-all,19,3.116,3.5,4.0,0.722,1.424
+voters,12,3.25,3.538,3.964,0.689,1.424
+non_voters,7,3.182,3.649,4.153,0.803,1.794
+all,19,3.182,3.576,4.0,0.7,1.441

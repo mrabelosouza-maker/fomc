@@ -1,0 +1,76 @@
+{
+  "speech_id": "barr-20261112-9578ef",
+  "member_id": "barr",
+  "title": "Yale University: AI and Inequality",
+  "date": "2026-11-12",
+  "url": "https://www.federalreserve.gov/newsevents/speech/barr20261112a.htm",
+  "source": "board",
+  "non_policy": true,
+  "summary": "Structural lecture at Yale on economic inequality and how AI could affect it: wealth and income concentration from the 2025 Survey of Consumer Finances, the historical evolution of inequality, the decline of the labor share to a record low of 52.8% in 2026Q2, and the risk that AI is capital-biased and reinforces market concentration (superstar firms, hyperscalers, frontier labs). He notes relatively little AI displacement so far but signs of substitution for younger workers, and urges society to prepare for possible short-term labor-market disruptions. There is no read on inflation, the stance or the rate path, so it is non-policy; it does not revise his Sep 29 Detroit message (+3.5, further adjustments likely).",
+  "key_quotes": [
+    {
+      "quote": "So far, there has been relatively little displacement of workers by AI and some significant evidence that the transition to AI is enhancing the productivity of some workers, increasing demand in some sectors, and even creating new occupations.",
+      "context": "Section on how AI will affect the labor share; the only current labor-market read.",
+      "dimension": "non_policy"
+    },
+    {
+      "quote": "We are already seeing signs that AI may be a labor substitute in some sectors, especially for younger, less-experienced workers.",
+      "context": "Same section; structural, not cyclical, labor concern.",
+      "dimension": "non_policy"
+    },
+    {
+      "quote": "The concentration of market power may help drive a widening of inequality that would strain the American Dream.",
+      "context": "Closing paragraph; a call for societal preparation, not a monetary-policy argument.",
+      "dimension": "non_policy"
+    }
+  ],
+  "llm_scores": {
+    "composite_hawk_dove": null,
+    "mandate_weight": null,
+    "inflation_conviction": null,
+    "labor_concern": null,
+    "policy_stance_read": null,
+    "near_term_bias": {
+      "direction": "unclear",
+      "pace": "n/a"
+    },
+    "theme_flags": [
+      "ai_productivity"
+    ]
+  },
+  "drivers": {
+    "oil_war": {
+      "intensity": 0,
+      "push": "neutral"
+    },
+    "underlying_inflation": {
+      "intensity": 0,
+      "push": "neutral"
+    },
+    "tariffs": {
+      "intensity": 0,
+      "push": "neutral"
+    },
+    "labor_market": {
+      "intensity": 1,
+      "push": "neutral"
+    },
+    "growth_demand": {
+      "intensity": 0,
+      "push": "neutral"
+    },
+    "other": {
+      "intensity": 0,
+      "push": "neutral"
+    }
+  },
+  "extractor_model": "claude-opus-5-5",
+  "extracted_at": "2026-12-10T00:00:00Z",
+  "rubric_version": "1.0",
+  "tone_score": {
+    "net_tone": 0.0159,
+    "hawk_hits": 1,
+    "dove_hits": 0,
+    "tokens": 3943
+  }
+}

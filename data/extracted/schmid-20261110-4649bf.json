@@ -1,0 +1,83 @@
+{
+  "speech_id": "schmid-20261110-4649bf",
+  "member_id": "schmid",
+  "title": "Energy and the Economy Conference (Houston) Fireside Chat: Policy Fairly Accommodative, Demand Not Energy Drives Inflation",
+  "date": "2026-11-10",
+  "url": "https://www.kansascityfed.org/",
+  "source": "kansascity",
+  "non_policy": false,
+  "summary": "In a fireside chat with KC Fed research director Joe Gruber at the joint KC-Dallas energy conference in Houston (manual transcript, no prepared text), Schmid says energy dominates the headline but 'gets more oxygen than it deserves': what worries him is the underlying, services-driven trend, which shows 'real concerning trends', and the demand underneath. Asked about neutral, he says he did not see policy as restrictive last year and 'today it's fairly accommodative'; district contacts report strong demand and pipelines and no restriction from rates. Inflation is 'top of mind' and the Fed must 'act', focusing on demand; the labor market is shaped by a structural demographic slowdown with benign wage growth, and he sees the late-2025 unemployment uptick as modest. Versus the Aug. 4 Agriculture speech (+4.0, 'will require tighter policy'), the diagnosis is unchanged and the stance read is even blunter (accommodative), but the Q&A format carries no explicit rate path, so the score is half a point lower on format, not on a softer view.",
+  "key_quotes": [
+    {
+      "quote": "And for me, I didn't think our rate was restrictive last year, and I believe today it's fairly accommodative.",
+      "context": "Answer on neutral rate / current stance, echoing Logan's speech earlier that day.",
+      "dimension": "policy_stance_read"
+    },
+    {
+      "quote": "That said, I worry sometimes that it gets more oxygen than it deserves when we think about issues of inflation.",
+      "context": "On energy: the supply shock dominates headlines but the underlying, demand-driven trend is what matters.",
+      "dimension": "inflation_conviction"
+    },
+    {
+      "quote": "But for me, what we're hearing is that demand is strong, our pipelines are strong-and this is going from companies to banks-and that the rate is not a cause for hesitation in most cases today.",
+      "context": "District contacts report no restraint from the current policy rate.",
+      "dimension": "composite_hawk_dove"
+    },
+    {
+      "quote": "And we've got to continue to focus on that demand and make good policy decisions to see if we can't equalize what's happening between inflation and labor.",
+      "context": "Risks question: inflation top of mind, energy a headline friction over strong demand.",
+      "dimension": "mandate_weight"
+    }
+  ],
+  "llm_scores": {
+    "composite_hawk_dove": 3.5,
+    "mandate_weight": 4.0,
+    "inflation_conviction": 4.0,
+    "labor_concern": 0.5,
+    "policy_stance_read": 0.5,
+    "near_term_bias": {
+      "direction": "hike",
+      "pace": "data-dependent"
+    },
+    "theme_flags": [
+      "fiscal",
+      "ai_productivity",
+      "housing"
+    ]
+  },
+  "drivers": {
+    "oil_war": {
+      "intensity": 2,
+      "push": "neutral"
+    },
+    "underlying_inflation": {
+      "intensity": 3,
+      "push": "hawkish"
+    },
+    "tariffs": {
+      "intensity": 0,
+      "push": "neutral"
+    },
+    "labor_market": {
+      "intensity": 2,
+      "push": "neutral"
+    },
+    "growth_demand": {
+      "intensity": 3,
+      "push": "hawkish"
+    },
+    "other": {
+      "intensity": 2,
+      "push": "hawkish"
+    }
+  },
+  "extractor_model": "claude-opus-5-5",
+  "extracted_at": "2026-12-10T00:00:00Z",
+  "rubric_version": "1.0",
+  "tone_score": {
+    "net_tone": -0.0372,
+    "hawk_hits": 2,
+    "dove_hits": 4,
+    "tokens": 2883
+  }
+}

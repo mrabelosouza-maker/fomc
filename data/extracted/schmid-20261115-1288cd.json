@@ -1,0 +1,82 @@
+{
+  "speech_id": "schmid-20261115-1288cd",
+  "member_id": "schmid",
+  "title": "NCUMA (Kohala Coast, Hawaii): Inflation Too Hot and Within the Fed's Control, We Have Work to Do",
+  "date": "2026-11-15",
+  "url": "https://www.kansascityfed.org/speeches/the-economic-outlook-monetary-policy-and-payments/",
+  "source": "kansascity",
+  "non_policy": false,
+  "summary": "In prepared remarks to a credit-union conference in Hawaii (half outlook, half FedNow), Schmid says inflation is 'running too hot', with PCE at 3.6% and 'moving in the wrong direction' and three-month annualized CPI at 5.7%, 'far too high'. He explicitly rules out the labor market as a source (wages ~3%, vacancy ratio ~1, 'largely in balance') and lists four drivers: energy (with markets pricing a prolonged oil rise), durable goods/tariffs, AI-buildout spillovers and health-care costs. He then rejects the two look-through narratives: supply shocks only raise prices in the context of strong demand, cost shocks from oil or tariffs may raise the pace and not just the level of inflation, and AI demand being rate-insensitive does not put inflation beyond the Fed's control: 'As Chairman Warsh said, we have work to do.' Versus the Nov. 10 Houston fireside chat (+3.5, 'fairly accommodative'), the inflation diagnosis is more detailed and harder-edged, but there is no read on the stance or an explicit path (only the implicit 'work to do'), so the score is slightly lower on content, not a dovish shift.",
+  "key_quotes": [
+    {
+      "quote": "By the Fed\u2019s preferred measure, PCE inflation was 3.6 percent in the most recent data, uncomfortably above the 2 percent price stability target, and moving in the wrong direction.",
+      "context": "Opening of the outlook section; followed by October CPI at a 5.7% three-month annualized pace, 'Far too high.'",
+      "dimension": "inflation_conviction"
+    },
+    {
+      "quote": "But right now, there is little evidence that the labor market or wages are contributing meaningfully to inflation.",
+      "context": "Labor market 'largely in balance': no reason for concern but not the source of inflation either.",
+      "dimension": "labor_concern"
+    },
+    {
+      "quote": "Additionally, I would be cautious in assuming that an increase in production costs, either through higher oil prices or tariffs, will only have a temporary effect on the pace of inflation.",
+      "context": "Rejecting the look-through-supply-shocks narrative.",
+      "dimension": "inflation_conviction"
+    },
+    {
+      "quote": "The Fed does have the tools to address inflation and has the responsibility to achieve price stability. As Chairman Warsh said, we have work to do.",
+      "context": "Conclusion of the policy section; the only (implicit) signal on the path.",
+      "dimension": "composite_hawk_dove"
+    }
+  ],
+  "llm_scores": {
+    "composite_hawk_dove": 3.0,
+    "mandate_weight": 4.5,
+    "inflation_conviction": 4.5,
+    "labor_concern": 0.5,
+    "policy_stance_read": null,
+    "near_term_bias": {
+      "direction": "hike",
+      "pace": "data-dependent"
+    },
+    "theme_flags": [
+      "tariffs",
+      "ai_productivity"
+    ]
+  },
+  "drivers": {
+    "oil_war": {
+      "intensity": 2,
+      "push": "hawkish"
+    },
+    "underlying_inflation": {
+      "intensity": 3,
+      "push": "hawkish"
+    },
+    "tariffs": {
+      "intensity": 2,
+      "push": "hawkish"
+    },
+    "labor_market": {
+      "intensity": 2,
+      "push": "neutral"
+    },
+    "growth_demand": {
+      "intensity": 3,
+      "push": "hawkish"
+    },
+    "other": {
+      "intensity": 1,
+      "push": "hawkish"
+    }
+  },
+  "extractor_model": "claude-opus-5-5",
+  "extracted_at": "2026-12-10T00:00:00Z",
+  "rubric_version": "1.0",
+  "tone_score": {
+    "net_tone": 0.0,
+    "hawk_hits": 0,
+    "dove_hits": 0,
+    "tokens": 2922
+  }
+}

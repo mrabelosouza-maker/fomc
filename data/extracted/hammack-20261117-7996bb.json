@@ -1,0 +1,77 @@
+{
+  "speech_id": "hammack-20261117-7996bb",
+  "member_id": "hammack",
+  "title": "Brookings Treasury Market Panel: Lessons from a Burning River on Market-Functioning Interventions",
+  "date": "2026-11-17",
+  "url": "https://www.clevelandfed.org/collections/speeches/2026/sp-20261117-lessons-from-a-burning-river",
+  "source": "cleveland",
+  "non_policy": true,
+  "summary": "Prepared panel remarks at Brookings on principles for Fed interventions in Treasury market stress: the bar for intervention should be high (low liquidity in volatile markets is normal; April 2025 was strained but functioning), actions should be temporary and targeted with a built-in exit, enhanced standing repo operations (all-day access, a FedNow link, bilateral or centrally cleared) should be the first line, Treasury purchases only if repo proves insufficient, and market-functioning purchases should be clearly separated from policy accommodation, possibly via a separate portfolio and balance-sheet line item. There is no read on inflation, the labor market, the stance or the December decision, so it is classified as non-policy (operations/financial stability); her policy stance in the base remains the Nov. 16 Bloomberg TV interview (successive small hikes toward a restrictive stance).",
+  "key_quotes": [
+    {
+      "quote": "First, the bar for intervention should be high.",
+      "context": "First of her proposed principles for Treasury market interventions.",
+      "dimension": "non_policy"
+    },
+    {
+      "quote": "The goal would be to sharpen the distinction between market-functioning actions and unconventional policy actions.",
+      "context": "Lesson from March 2020, when market-functioning purchases blurred into accommodation.",
+      "dimension": "non_policy"
+    },
+    {
+      "quote": "Finally, Fed communications should clearly distinguish policy actions from market-functioning actions.",
+      "context": "Communication principle, citing the Bank of England's 2022 purchases during a tightening cycle.",
+      "dimension": "non_policy"
+    }
+  ],
+  "llm_scores": {
+    "composite_hawk_dove": null,
+    "mandate_weight": null,
+    "inflation_conviction": null,
+    "labor_concern": null,
+    "policy_stance_read": null,
+    "near_term_bias": {
+      "direction": "unclear",
+      "pace": "n/a"
+    },
+    "theme_flags": [
+      "financial_stability",
+      "balance_sheet_qt"
+    ]
+  },
+  "drivers": {
+    "oil_war": {
+      "intensity": 0,
+      "push": "neutral"
+    },
+    "underlying_inflation": {
+      "intensity": 0,
+      "push": "neutral"
+    },
+    "tariffs": {
+      "intensity": 0,
+      "push": "neutral"
+    },
+    "labor_market": {
+      "intensity": 0,
+      "push": "neutral"
+    },
+    "growth_demand": {
+      "intensity": 0,
+      "push": "neutral"
+    },
+    "other": {
+      "intensity": 1,
+      "push": "neutral"
+    }
+  },
+  "extractor_model": "claude-opus-5-5",
+  "extracted_at": "2026-12-10T00:00:00Z",
+  "rubric_version": "1.0",
+  "tone_score": {
+    "net_tone": -0.0583,
+    "hawk_hits": 1,
+    "dove_hits": 3,
+    "tokens": 2649
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "speech_id": "paulson-20261119-00bccc",
+  "member_id": "paulson",
+  "title": "Money Marketeers: Monetary Policy Communication and the Reaction Function; More Tightening to Do",
+  "date": "2026-11-19",
+  "url": "https://www.philadelphiafed.org/the-economy/monetary-policy/261119-money-marketeers-speech",
+  "source": "philadelphia",
+  "non_policy": false,
+  "summary": "The prepared text is a framework speech on communication: she argues that a shared understanding of the reaction function matters more than explicit rate-path guidance in normal times, that credibility is essential, and that public signals such as the dot plot can crowd out private information. Its only policy content restates her November 10 view that the October hold was 'a matter of pace, not direction' and that, because markets expected further tightening, 'the pause did not leave policy behind where it needed to be'; it also stresses that looking through a fading price shock is only credible if expectations stay anchored. The rate signal came in the Q&A, known only from press coverage: the Fed has 'more tightening to do', 'the way we bring inflation down is by having higher rates', and with growth strengthening and the labor market at full employment, lowering inflation is the priority, at a deliberate pace that lets the economy adjust. Versus November 10 there is no change in direction; the score is half a point lower because the speech itself carries no new assessment of the data and the hawkish lines rest on a few press quotes.",
+  "key_quotes": [
+    {
+      "quote": "In October, markets expected further tightening, so the pause did not leave policy behind where it needed to be.",
+      "context": "Prepared text: example of how a shared understanding of the reaction function lets policy move deliberately.",
+      "dimension": "policy_stance_read"
+    },
+    {
+      "quote": "If long-run inflation expectations are well anchored, it can be appropriate, though, to respond less, or not at all.",
+      "context": "Prepared text: on fading supply-type price shocks, conditioned on acting if the effect does not fade.",
+      "dimension": "inflation_conviction"
+    },
+    {
+      "quote": "The way we bring inflation down is by having higher rates",
+      "context": "Q&A after the speech, as quoted by Reuters.",
+      "dimension": "composite_hawk_dove"
+    }
+  ],
+  "llm_scores": {
+    "composite_hawk_dove": 2.5,
+    "mandate_weight": 3.5,
+    "inflation_conviction": 3.0,
+    "labor_concern": 0.5,
+    "policy_stance_read": 1.0,
+    "near_term_bias": {
+      "direction": "hike",
+      "pace": "gradual"
+    },
+    "theme_flags": []
+  },
+  "drivers": {
+    "oil_war": {
+      "intensity": 1,
+      "push": "neutral"
+    },
+    "underlying_inflation": {
+      "intensity": 2,
+      "push": "hawkish"
+    },
+    "tariffs": {
+      "intensity": 0,
+      "push": "neutral"
+    },
+    "labor_market": {
+      "intensity": 1,
+      "push": "neutral"
+    },
+    "growth_demand": {
+      "intensity": 1,
+      "push": "hawkish"
+    },
+    "other": {
+      "intensity": 2,
+      "push": "neutral"
+    }
+  },
+  "extractor_model": "claude-opus-5-5",
+  "extracted_at": "2026-12-10T00:00:00Z",
+  "rubric_version": "1.0",
+  "tone_score": {
+    "net_tone": 0.0841,
+    "hawk_hits": 7,
+    "dove_hits": 1,
+    "tokens": 2860
+  }
+}

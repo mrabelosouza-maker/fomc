@@ -1,0 +1,83 @@
+{
+  "speech_id": "goolsbee-20261112-b71aa3",
+  "member_id": "goolsbee",
+  "title": "Yahoo Finance Interview: Failing on Inflation Side, No Progress Means Higher Rates",
+  "date": "2026-11-12",
+  "url": "https://finance.yahoo.com/",
+  "source": "yahoo_finance",
+  "non_policy": false,
+  "summary": "In a Yahoo Finance interview, Goolsbee says inflation has gone the wrong direction for three or four months in the 'more disturbingly persistent categories like services, health care', and that the Fed is 'inching' into historically tough territory, so 'we do well to try to prevent it from getting worse'. He frames the data-center build-out as a historically sized stimulus and AI-related wealth effects as overheating demand for the Fed's day job, worries about a wage-price spiral if expectations unanchor (not yet visible in market measures), and states the reaction function bluntly: 'we're failing on the inflation side of the dual mandate', with no stagflationary trade-off; if there is no progress 'we're going to see the opposite when it comes to rates'. He again refuses to commit to 50bp, cautions against over-indexing on one print given 6-18 month lags, and notes that with real progress rates would settle 'well below where they are today'. Versus the Nov. 10 PBS interview (+3.0), the message is the same hawkish conditionality, made more explicit on the rate path but balanced by the lags and steady-state caveats.",
+  "key_quotes": [
+    {
+      "quote": "Right now, we're failing on the inflation side of the dual mandate.",
+      "context": "Closing answer on the 50bp question; no stagflationary trade-off.",
+      "dimension": "mandate_weight"
+    },
+    {
+      "quote": "If we're seeing the opposite of progress on inflation, then we're going to see the opposite when it comes to rates in my opinion.",
+      "context": "His explicit reaction function for the rate path.",
+      "dimension": "composite_hawk_dove"
+    },
+    {
+      "quote": "Once we get back to steady state, where rates would end up is somewhere well below where they are today.",
+      "context": "Conditional on progress from the supply side; current policy is above his steady-state level.",
+      "dimension": "policy_stance_read"
+    },
+    {
+      "quote": "So that makes me not want to certainly not want to overindex on any one month's inflation report and not want to overindex on thinking that one specific action in the very recent past would already be showing up in the data.",
+      "context": "Lags of 6-18 months; caution against reacting to a single print.",
+      "dimension": "composite_hawk_dove"
+    }
+  ],
+  "llm_scores": {
+    "composite_hawk_dove": 3.0,
+    "mandate_weight": 4.5,
+    "inflation_conviction": 4.0,
+    "labor_concern": 0.5,
+    "policy_stance_read": 2.5,
+    "near_term_bias": {
+      "direction": "hike",
+      "pace": "data-dependent"
+    },
+    "theme_flags": [
+      "ai_productivity",
+      "tariffs",
+      "financial_stability"
+    ]
+  },
+  "drivers": {
+    "oil_war": {
+      "intensity": 2,
+      "push": "hawkish"
+    },
+    "underlying_inflation": {
+      "intensity": 3,
+      "push": "hawkish"
+    },
+    "tariffs": {
+      "intensity": 2,
+      "push": "hawkish"
+    },
+    "labor_market": {
+      "intensity": 1,
+      "push": "neutral"
+    },
+    "growth_demand": {
+      "intensity": 3,
+      "push": "hawkish"
+    },
+    "other": {
+      "intensity": 1,
+      "push": "neutral"
+    }
+  },
+  "extractor_model": "claude-opus-5-5",
+  "extracted_at": "2026-12-10T00:00:00Z",
+  "rubric_version": "1.0",
+  "tone_score": {
+    "net_tone": 0.3565,
+    "hawk_hits": 11,
+    "dove_hits": 0,
+    "tokens": 2014
+  }
+}

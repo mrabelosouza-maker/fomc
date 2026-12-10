@@ -1,0 +1,69 @@
+{
+  "speech_id": "goolsbee-20261113-3e6dcd",
+  "member_id": "goolsbee",
+  "title": "CNBC Interview (Bloomberg): Fed Must Reestablish Its Inflation Credibility",
+  "date": "2026-11-13",
+  "url": "https://news.bgov.com/banking-law/goolsbee-says-fed-must-reestablish-its-inflation-credibility",
+  "source": "bloomberg",
+  "non_policy": false,
+  "summary": "Press coverage only (the visible lead of a paywalled Bloomberg story), so the read rests on a single quote. In a CNBC interview, Goolsbee says the Fed 'has definitely got work to do to continue to reestablish its credibility' on inflation, and that cost pressures are building and have proven stickier than officials anticipated. The coverage reveals no rate path, labor-market or stance read. Versus the Nov. 12 Yahoo Finance interview (+3.0), the message is consistent (inflation side of the mandate failing, more work to do), with the credibility framing a slight escalation in wording.",
+  "key_quotes": [
+    {
+      "quote": "The central bank has definitely got work to do to continue to reestablish its credibility",
+      "context": "Bloomberg lead; the quote ends 'on inflation'.",
+      "dimension": "composite_hawk_dove"
+    },
+    {
+      "quote": "He added that cost pressures are building and have proven stickier than Fed officials anticipated.",
+      "context": "Reported speech (Bloomberg paraphrase, not a direct quote); the only other content in the visible coverage.",
+      "dimension": "inflation_conviction"
+    }
+  ],
+  "llm_scores": {
+    "composite_hawk_dove": 3.0,
+    "mandate_weight": 3.5,
+    "inflation_conviction": 4.0,
+    "labor_concern": null,
+    "policy_stance_read": null,
+    "near_term_bias": {
+      "direction": "hike",
+      "pace": "data-dependent"
+    },
+    "theme_flags": []
+  },
+  "drivers": {
+    "oil_war": {
+      "intensity": 0,
+      "push": "neutral"
+    },
+    "underlying_inflation": {
+      "intensity": 2,
+      "push": "hawkish"
+    },
+    "tariffs": {
+      "intensity": 0,
+      "push": "neutral"
+    },
+    "labor_market": {
+      "intensity": 0,
+      "push": "neutral"
+    },
+    "growth_demand": {
+      "intensity": 0,
+      "push": "neutral"
+    },
+    "other": {
+      "intensity": 1,
+      "push": "hawkish"
+    }
+  },
+  "extractor_model": "claude-opus-5-5",
+  "extracted_at": "2026-12-10T00:00:00Z",
+  "rubric_version": "1.0",
+  "tone_score": {
+    "net_tone": 0.0418,
+    "hawk_hits": 1,
+    "dove_hits": 0,
+    "tokens": 143
+  }
+}

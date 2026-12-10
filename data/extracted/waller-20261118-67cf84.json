@@ -1,0 +1,79 @@
+{
+  "speech_id": "waller-20261118-67cf84",
+  "member_id": "waller",
+  "title": "CNBC Interview (press coverage): 50bp in December or Clear Signal of January Hike",
+  "date": "2026-11-18",
+  "url": "https://www.businessday.co.za/world/americas/2026-11-18-waller-hints-at-more-aggressive-fed-response-over-inflation/",
+  "source": "reuters",
+  "non_policy": false,
+  "summary": "Press coverage only (Reuters, Bloomberg, Decrypt and others on a CNBC interview; no transcript). With October core CPI having met the 0.3 percent threshold he set on November 10, Waller moves from 'consider 50bp if CPI is hot' to 'we've got to do something': either a 50 basis point hike at the December 8-9 meeting or a very clear signal, in the statement or in Chair Warsh's press conference, that the Fed will hike again in January and keep going; otherwise 'you have to go 50 in December.' The driver is inflation psychology rather than energy: inflation is 'heading in the wrong direction and it is spreading out,' mostly in services beyond the reach of oil and other temporary factors, running above 3 percent annualised and possibly accelerating, and businesses are starting to treat 3 percent as normal and pass it through, so the Fed 'might need to shock people' and 'can't wait.' He is also reported as saying the Fed may need to go beyond reversing last year's cuts, and he openly pushes back on Warsh's aversion to forward guidance ('We should be using communication to do what we want'). The score edges above November 10 because the conditional has turned into an explicit demand; labor and growth are not discussed in the coverage.",
+  "key_quotes": [
+    {
+      "quote": "\u201cIf you really want to get it down you\u2019ve got to start taking aggressive actions,\u201d",
+      "context": "Reuters: followed by the choice between a 50bp hike on December 8-9 or using the statement/press conference to set expectations for further hikes.",
+      "dimension": "composite_hawk_dove"
+    },
+    {
+      "quote": "\u201cSo in that world, if you\u2019re not going to signal this very clearly to markets,\u201d he added, \u201cthen you have to go 50 in December to put it in place and get it done.\u201d",
+      "context": "Bloomberg: two 25bp moves only work with a 'credible signal' of a January hike; otherwise 50bp in December.",
+      "dimension": "policy_stance_read"
+    },
+    {
+      "quote": "So you might need to shock people to say, wait a minute, 3% is not the number you should be thinking about going forward\u2026.",
+      "context": "Reuters: after saying businesses are starting to put through 3% price increases because they think they can.",
+      "dimension": "inflation_conviction"
+    },
+    {
+      "quote": "We should be using communication to do what we want, to get the markets to help us do our job.",
+      "context": "Reuters: pushback on Warsh's preference to avoid forward guidance; communication as a tool to tighten via market expectations.",
+      "dimension": "composite_hawk_dove"
+    }
+  ],
+  "llm_scores": {
+    "composite_hawk_dove": 5.0,
+    "mandate_weight": 4.5,
+    "inflation_conviction": 5.0,
+    "labor_concern": null,
+    "policy_stance_read": 1.0,
+    "near_term_bias": {
+      "direction": "hike",
+      "pace": "urgent"
+    },
+    "theme_flags": []
+  },
+  "drivers": {
+    "oil_war": {
+      "intensity": 1,
+      "push": "neutral"
+    },
+    "underlying_inflation": {
+      "intensity": 3,
+      "push": "hawkish"
+    },
+    "tariffs": {
+      "intensity": 0,
+      "push": "neutral"
+    },
+    "labor_market": {
+      "intensity": 0,
+      "push": "neutral"
+    },
+    "growth_demand": {
+      "intensity": 0,
+      "push": "neutral"
+    },
+    "other": {
+      "intensity": 2,
+      "push": "hawkish"
+    }
+  },
+  "extractor_model": "claude-opus-5-5",
+  "extracted_at": "2026-12-10T00:00:00Z",
+  "rubric_version": "1.0",
+  "tone_score": {
+    "net_tone": 0.1362,
+    "hawk_hits": 7,
+    "dove_hits": 3,
+    "tokens": 3033
+  }
+}

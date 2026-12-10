@@ -1,0 +1,76 @@
+{
+  "speech_id": "bowman-20261125-2e2de4",
+  "member_id": "bowman",
+  "title": "ASBA-BCBS-FSI Meeting for the Americas (video): Modernizing Banking Supervision",
+  "date": "2026-11-25",
+  "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261125a.htm",
+  "source": "board",
+  "non_policy": true,
+  "summary": "Pre-recorded video remarks to the ASBA-BCBS-FSI high-level supervisory meeting in Brasilia on modernizing banking supervision: lessons from the SVB failure (supervisors had the information but failed to translate it into timely, decisive action), keeping regulatory frameworks current with the financial landscape, and cross-border supervisory cooperation in the Americas. There is no read on inflation, the labor market, the policy stance or the rate path, so it is non-policy under the rubric. Nothing in it revises the monetary-policy message of her Nov 10 CFR speech (+2.5, still work to do on inflation).",
+  "key_quotes": [
+    {
+      "quote": "A central lesson is that the failure of supervision was not a failure to obtain information.",
+      "context": "SVB case study, drawing on the supervisory review released in September.",
+      "dimension": "non_policy"
+    },
+    {
+      "quote": "It was a failure to translate information into timely, decisive action.",
+      "context": "Same passage; the core supervisory message of the speech.",
+      "dimension": "non_policy"
+    },
+    {
+      "quote": "Third, banking supervisors throughout the Americas must be effective.",
+      "context": "Third of three framing points (lessons from failures, modern frameworks, regional effectiveness).",
+      "dimension": "non_policy"
+    }
+  ],
+  "llm_scores": {
+    "composite_hawk_dove": null,
+    "mandate_weight": null,
+    "inflation_conviction": null,
+    "labor_concern": null,
+    "policy_stance_read": null,
+    "near_term_bias": {
+      "direction": "unclear",
+      "pace": "n/a"
+    },
+    "theme_flags": [
+      "financial_stability"
+    ]
+  },
+  "drivers": {
+    "oil_war": {
+      "intensity": 0,
+      "push": "neutral"
+    },
+    "underlying_inflation": {
+      "intensity": 0,
+      "push": "neutral"
+    },
+    "tariffs": {
+      "intensity": 0,
+      "push": "neutral"
+    },
+    "labor_market": {
+      "intensity": 0,
+      "push": "neutral"
+    },
+    "growth_demand": {
+      "intensity": 0,
+      "push": "neutral"
+    },
+    "other": {
+      "intensity": 0,
+      "push": "neutral"
+    }
+  },
+  "extractor_model": "claude-opus-5-5",
+  "extracted_at": "2026-12-10T00:00:00Z",
+  "rubric_version": "1.0",
+  "tone_score": {
+    "net_tone": -0.0255,
+    "hawk_hits": 0,
+    "dove_hits": 1,
+    "tokens": 3453
+  }
+}

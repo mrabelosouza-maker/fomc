@@ -1,0 +1,77 @@
+{
+  "speech_id": "venable-20261117-bc297b",
+  "member_id": "venable",
+  "title": "Quarterly Essay: Formulating Good Monetary Policy Requires Lots of Listening",
+  "date": "2026-11-17",
+  "url": "https://www.atlantafed.org/news-and-events/messages-from-president/2026/11/17/formulating-good-monetary-policy-requires-lots-of-listening",
+  "source": "atlanta",
+  "non_policy": false,
+  "summary": "Venable's quarterly essay is mostly about grassroots outreach, but it opens with a short macro read: 'energy prices and the AI buildout continue to fuel inflation that remains well above' the 2% goal, while growth holds up on consumption and AI infrastructure investment. The rest leans toward the soft spots: a 'stable if unspectacular' low-hire, low-fire labor market with 'widespread anxiety about the ability to find jobs' among low- and moderate-income workers, households strained by rising costs (more buy-now-pay-later, lower restaurant traffic), and housing affordability weighing on labor supply. She takes no position on rates, the stance or the December meeting. Versus her May 12 essay ('wait and see', time not right to loosen, policy mildly restrictive to neutral), the inflation diagnosis shifts from the oil shock alone to energy plus AI demand, and the labor read moves from solid to subdued churn; with no policy prescription, the score is a bit lower partly because of the format, not a clear dovish turn.",
+  "key_quotes": [
+    {
+      "quote": "Energy prices and the AI buildout continue to fuel inflation that remains well above the Federal Open Market Committee's 2 percent goal.",
+      "context": "Opening of her brief summary of the macroeconomy.",
+      "dimension": "inflation_conviction"
+    },
+    {
+      "quote": "Meanwhile, the labor market is stable if unspectacular.",
+      "context": "Introduces the low-hire, low-fire description of the labor market.",
+      "dimension": "labor_concern"
+    },
+    {
+      "quote": "Well, there's widespread anxiety about the ability to find jobs, especially among those who earn low to moderate incomes, despite a labor market with low unemployment due to roughly balanced supply and demand for workers.",
+      "context": "What Atlanta Fed contacts hear from workers; followed by research on subdued churn.",
+      "dimension": "labor_concern"
+    }
+  ],
+  "llm_scores": {
+    "composite_hawk_dove": 0.5,
+    "mandate_weight": 0.5,
+    "inflation_conviction": 3.0,
+    "labor_concern": 2.0,
+    "policy_stance_read": null,
+    "near_term_bias": {
+      "direction": "unclear",
+      "pace": "n/a"
+    },
+    "theme_flags": [
+      "ai_productivity",
+      "housing"
+    ]
+  },
+  "drivers": {
+    "oil_war": {
+      "intensity": 2,
+      "push": "hawkish"
+    },
+    "underlying_inflation": {
+      "intensity": 1,
+      "push": "hawkish"
+    },
+    "tariffs": {
+      "intensity": 0,
+      "push": "neutral"
+    },
+    "labor_market": {
+      "intensity": 2,
+      "push": "dovish"
+    },
+    "growth_demand": {
+      "intensity": 2,
+      "push": "neutral"
+    },
+    "other": {
+      "intensity": 1,
+      "push": "neutral"
+    }
+  },
+  "extractor_model": "claude-opus-5-5",
+  "extracted_at": "2026-12-10T00:00:00Z",
+  "rubric_version": "1.0",
+  "tone_score": {
+    "net_tone": 0.0,
+    "hawk_hits": 0,
+    "dove_hits": 0,
+    "tokens": 1449
+  }
+}

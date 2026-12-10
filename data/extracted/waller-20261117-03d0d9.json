@@ -1,0 +1,71 @@
+{
+  "speech_id": "waller-20261117-03d0d9",
+  "member_id": "waller",
+  "title": "Clearing House Annual Conference: Tokenization, Competition and Trust in Payments",
+  "date": "2026-11-17",
+  "url": "https://www.federalreserve.gov/newsevents/speech/waller20261117a.htm",
+  "source": "board",
+  "non_policy": true,
+  "summary": "A payments speech at The Clearing House annual conference on tokenization: how blockchains, tokenized deposits, stablecoins and smart contracts are increasing competition between new entrants and incumbents, why new tokenized services must earn trust through governance and clear legal frameworks, and why traditional rails and central bank money remain the foundation for final settlement ('its presence at the foundation of the system is essential'). There is no read on inflation, the labor market, the policy stance or the December meeting; the only macro-adjacent element is the Fed's role in monitoring financial-stability risks from new payment technologies. Non-policy for reaction-function purposes. Versus the November 10 BoE Watchers speech (+4.5, December hike with 50bp on the table if CPI ran hot), nothing in the policy message is revised; his monetary-policy view the next day came through the CNBC interview (waller-20261118).",
+  "key_quotes": [
+    {
+      "quote": "In particular, central bank money need not be used in every transaction or on every platform, but its presence at the foundation of the system is essential.",
+      "context": "Core payments message: tokenized markets still need traditional rails and central bank money for final settlement.",
+      "dimension": "non_policy"
+    },
+    {
+      "quote": "And, lastly, the Federal Reserve will continue to support responsible innovation by regularly engaging with and listening to industry, providing core payment and settlement infrastructure on which all market participants can build, and monitoring risks to financial stability.",
+      "context": "The Fed's role in payments innovation; the only reference to financial stability, no monetary-policy content.",
+      "dimension": "non_policy"
+    }
+  ],
+  "llm_scores": {
+    "composite_hawk_dove": null,
+    "mandate_weight": null,
+    "inflation_conviction": null,
+    "labor_concern": null,
+    "policy_stance_read": null,
+    "near_term_bias": {
+      "direction": "unclear",
+      "pace": "n/a"
+    },
+    "theme_flags": [
+      "financial_stability"
+    ]
+  },
+  "drivers": {
+    "oil_war": {
+      "intensity": 0,
+      "push": "neutral"
+    },
+    "underlying_inflation": {
+      "intensity": 0,
+      "push": "neutral"
+    },
+    "tariffs": {
+      "intensity": 0,
+      "push": "neutral"
+    },
+    "labor_market": {
+      "intensity": 0,
+      "push": "neutral"
+    },
+    "growth_demand": {
+      "intensity": 0,
+      "push": "neutral"
+    },
+    "other": {
+      "intensity": 1,
+      "push": "neutral"
+    }
+  },
+  "extractor_model": "claude-opus-5-5",
+  "extracted_at": "2026-12-10T00:00:00Z",
+  "rubric_version": "1.0",
+  "tone_score": {
+    "net_tone": 0.0,
+    "hawk_hits": 0,
+    "dove_hits": 0,
+    "tokens": 3086
+  }
+}

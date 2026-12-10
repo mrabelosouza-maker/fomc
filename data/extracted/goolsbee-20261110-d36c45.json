@@ -1,0 +1,82 @@
+{
+  "speech_id": "goolsbee-20261110-d36c45",
+  "member_id": "goolsbee",
+  "title": "PBS NewsHour Interview: Borderline Disturbing CPI, a Real Inflation Issue to Deal With",
+  "date": "2026-11-10",
+  "url": "https://www.pbs.org/newshour/",
+  "source": "pbs",
+  "non_policy": false,
+  "summary": "On the day of the October CPI, Goolsbee calls the report 'borderline disturbing': tariff effects that were supposed to have faded persist, and the most troubling part is services inflation that is not coming down and is probably not mostly driven by oil or tariffs, so 'we've got a real inflation issue on our hands' that the Fed will 'have to deal with'. He adds a demand-side component from the AI data-center build-out ('old-fashioned demand overheating') that he fears is drifting into overall overheating, warns that whenever one hears 'transitory' 'the hair on your neck should be standing up', and says the employment side is doing well while the inflation side is not. Asked about Waller's 50bp idea he refuses to tie hands but says 'everything is always on the table' and inflation 'is going the wrong way'. Versus the Nov. 9 Chicago event (press-only, +3.0), the diagnosis is the same but fuller (tariff persistence, services, unanchoring risk) and he now pointedly leaves a larger hike on the table, without giving a path.",
+  "key_quotes": [
+    {
+      "quote": "And perhaps the most troubling part is that services inflation, including health care and a bunch of things people don't need reminders to know that inflation remains too high, services inflation is not coming down, is probably not mostly driven by oil prices or tariffs or things that might be transitory, and so we've got a real inflation issue on our hands that has been developing and we are going to have to deal with that.",
+      "context": "Reaction to the October CPI.",
+      "dimension": "inflation_conviction"
+    },
+    {
+      "quote": "The employment side is doing pretty well, and the inflation side is not doing well.",
+      "context": "Dual-mandate assessment.",
+      "dimension": "mandate_weight"
+    },
+    {
+      "quote": "A lot of those things were supposed to go away and might still go away and prove transitory, but whenever you start hearing the word transitory, the hair on your neck should be standing up a little bit.",
+      "context": "Against looking through the shocks.",
+      "dimension": "inflation_conviction"
+    },
+    {
+      "quote": "I will say it is literally the biggest table I've ever seen in my life in that room, so everything is always on the table, and we must get inflation back down to target.",
+      "context": "Answer to whether he backs Waller's half-point idea for December.",
+      "dimension": "composite_hawk_dove"
+    }
+  ],
+  "llm_scores": {
+    "composite_hawk_dove": 3.0,
+    "mandate_weight": 4.0,
+    "inflation_conviction": 4.5,
+    "labor_concern": 0.5,
+    "policy_stance_read": null,
+    "near_term_bias": {
+      "direction": "hike",
+      "pace": "data-dependent"
+    },
+    "theme_flags": [
+      "ai_productivity",
+      "tariffs"
+    ]
+  },
+  "drivers": {
+    "oil_war": {
+      "intensity": 2,
+      "push": "hawkish"
+    },
+    "underlying_inflation": {
+      "intensity": 3,
+      "push": "hawkish"
+    },
+    "tariffs": {
+      "intensity": 2,
+      "push": "hawkish"
+    },
+    "labor_market": {
+      "intensity": 1,
+      "push": "neutral"
+    },
+    "growth_demand": {
+      "intensity": 3,
+      "push": "hawkish"
+    },
+    "other": {
+      "intensity": 0,
+      "push": "neutral"
+    }
+  },
+  "extractor_model": "claude-opus-5-5",
+  "extracted_at": "2026-12-10T00:00:00Z",
+  "rubric_version": "1.0",
+  "tone_score": {
+    "net_tone": 0.076,
+    "hawk_hits": 3,
+    "dove_hits": 2,
+    "tokens": 1082
+  }
+}

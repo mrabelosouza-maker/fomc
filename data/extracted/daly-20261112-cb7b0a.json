@@ -1,0 +1,83 @@
+{
+  "speech_id": "daly-20261112-cb7b0a",
+  "member_id": "daly",
+  "title": "SIEPR Policy Forum (Stanford): We Have an Inflation Problem, Bias Is Further Tightening",
+  "date": "2026-11-12",
+  "url": "https://www.frbsf.org/news-and-media/events/2026/11/mary-c-daly-siepr-policy-forum-2026/",
+  "source": "sanfrancisco",
+  "non_policy": false,
+  "summary": "Keynote on AI and the economy plus Q&A at Stanford's SIEPR, with a full policy section. Daly's verdict is that with a stable labor market and good, technology-led growth 'we've got an inflation problem', not primarily driven by AI; she now rejects the textbook look-through because three overlapping shocks (tariffs, war/energy, AI) hit an economy already above target and are bleeding into sticky services inflation, so 'my bias is that further tightening will be needed' and 'the pressure is up, not down'. The offsets are explicit: medium- and longer-run expectations are still consistent with 2%, the private sector is disciplining AI-related prices, and tighter financial conditions are 'in alignment' with her reaction function, which 'gives us a little more time to make really calibrated decisions' on how much and when. Versus the Nov. 6 CNBC wire (two quotes, +3.0), the hike bias is unchanged but now comes with the full diagnosis (overlapping shocks changing underlying inflation, services stickiness, a list of r* drivers that is tilting up) and with a stated preference for a calibrated, not rushed, pace.",
+  "key_quotes": [
+    {
+      "quote": "So when I put all of this together, the point for monetary policy is we\u2019ve got an inflation problem.",
+      "context": "Bottom line of her four-lens review (growth, productivity, inflation, labor).",
+      "dimension": "mandate_weight"
+    },
+    {
+      "quote": "And with my bias, as I\u2019ve been saying, my bias is that further tightening will be needed because you just see this consistent pressure on inflation that isn\u2019t simply in the sectors that are most directly affected by tariffs or oil.",
+      "context": "Q&A answer after explaining why overlapping shocks may change the underlying rate of inflation; services bleeding in.",
+      "dimension": "composite_hawk_dove"
+    },
+    {
+      "quote": "So I think that gives us a little more time to make really calibrated decisions.",
+      "context": "Market pricing and tighter financial conditions are aligned with her reaction function, so no need to rush.",
+      "dimension": "policy_stance_read"
+    },
+    {
+      "quote": "If you want to deliver price stability in a stable labor market with good growth, that means tightening policy.",
+      "context": "Markets understand the Fed's commitment; current conditions imply further tightening.",
+      "dimension": "policy_stance_read"
+    }
+  ],
+  "llm_scores": {
+    "composite_hawk_dove": 3.0,
+    "mandate_weight": 3.5,
+    "inflation_conviction": 3.5,
+    "labor_concern": 1.0,
+    "policy_stance_read": 1.5,
+    "near_term_bias": {
+      "direction": "hike",
+      "pace": "gradual"
+    },
+    "theme_flags": [
+      "ai_productivity",
+      "tariffs",
+      "r_star"
+    ]
+  },
+  "drivers": {
+    "oil_war": {
+      "intensity": 2,
+      "push": "hawkish"
+    },
+    "underlying_inflation": {
+      "intensity": 3,
+      "push": "hawkish"
+    },
+    "tariffs": {
+      "intensity": 1,
+      "push": "hawkish"
+    },
+    "labor_market": {
+      "intensity": 2,
+      "push": "neutral"
+    },
+    "growth_demand": {
+      "intensity": 2,
+      "push": "hawkish"
+    },
+    "other": {
+      "intensity": 2,
+      "push": "neutral"
+    }
+  },
+  "extractor_model": "claude-opus-5-5",
+  "extracted_at": "2026-12-10T00:00:00Z",
+  "rubric_version": "1.0",
+  "tone_score": {
+    "net_tone": 0.0756,
+    "hawk_hits": 13,
+    "dove_hits": 6,
+    "tokens": 8564
+  }
+}

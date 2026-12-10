@@ -1,0 +1,77 @@
+{
+  "speech_id": "logan-20261113-707b9d",
+  "member_id": "logan",
+  "title": "Bank Funding Conference (Dallas Fed): Operational Readiness and Bank Funding",
+  "date": "2026-11-13",
+  "url": "https://www.dallasfed.org/news/speeches/logan/2026/lkl261113",
+  "source": "dallas",
+  "non_policy": true,
+  "summary": "Opening remarks at the Dallas/Boston Fed bank-funding conference on operational readiness: banks should pre-position discount-window collateral and test loans; the Fed should extend the discount window to weekends and holidays as instant payments and extended Fedwire hours raise off-day liquidity needs, centrally clear its repo operations, and prepare to lend to designated financial market utilities. On Treasury market functioning she prefers lending over purchases and, if purchases are needed, a separate account with a commitment to sell soon so they do not provide stimulus; she judges the Treasury market to be functioning very well and does not see high or rapidly rising yields as dysfunction. The only policy content is a cross-reference to her Nov. 10 speech ('inflation is currently trending too high... it is necessary to make policy more restrictive, not less'), with no new read on the outlook or path, so it is classified as non-policy (operations); her stance in the base remains the Nov. 10 Houston speech (+4.5).",
+  "key_quotes": [
+    {
+      "quote": "The Fed should extend discount window operations to weekends and holidays.",
+      "context": "First of three proposals to strengthen the Fed's operational readiness.",
+      "dimension": "non_policy"
+    },
+    {
+      "quote": "As I discussed in a speech earlier this week, it is necessary to make policy more restrictive, not less.",
+      "context": "Only policy reference: why market-functioning purchases cannot double as accommodation now.",
+      "dimension": "non_policy"
+    },
+    {
+      "quote": "I don\u2019t see high yields or rapidly rising yields, in themselves, as a sign of dysfunction.",
+      "context": "Her criteria for Treasury market dysfunction (liquidity relative to volatility).",
+      "dimension": "non_policy"
+    }
+  ],
+  "llm_scores": {
+    "composite_hawk_dove": null,
+    "mandate_weight": null,
+    "inflation_conviction": null,
+    "labor_concern": null,
+    "policy_stance_read": null,
+    "near_term_bias": {
+      "direction": "unclear",
+      "pace": "n/a"
+    },
+    "theme_flags": [
+      "financial_stability",
+      "balance_sheet_qt"
+    ]
+  },
+  "drivers": {
+    "oil_war": {
+      "intensity": 0,
+      "push": "neutral"
+    },
+    "underlying_inflation": {
+      "intensity": 1,
+      "push": "hawkish"
+    },
+    "tariffs": {
+      "intensity": 0,
+      "push": "neutral"
+    },
+    "labor_market": {
+      "intensity": 0,
+      "push": "neutral"
+    },
+    "growth_demand": {
+      "intensity": 0,
+      "push": "neutral"
+    },
+    "other": {
+      "intensity": 1,
+      "push": "neutral"
+    }
+  },
+  "extractor_model": "claude-opus-5-5",
+  "extracted_at": "2026-12-10T00:00:00Z",
+  "rubric_version": "1.0",
+  "tone_score": {
+    "net_tone": 0.0556,
+    "hawk_hits": 3,
+    "dove_hits": 0,
+    "tokens": 2907
+  }
+}

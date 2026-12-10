@@ -1,0 +1,84 @@
+{
+  "speech_id": "bowman-20261110-668cf3",
+  "member_id": "bowman",
+  "title": "Council on Foreign Relations: Still Work to Do on Inflation, Tightening Weighed Against Costs",
+  "date": "2026-11-10",
+  "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261110a.htm",
+  "source": "board",
+  "non_policy": false,
+  "summary": "Full outlook-and-policy speech at the Council on Foreign Relations (identical remarks later at Unleash Prosperity Now). Bowman says the labor market has stabilized and improved more than she expected (unemployment 4.1%, near her natural-rate estimate, low-hire/low-fire, wages not a source of inflation), while progress on inflation has stalled for about two years, core PCE likely rose to 3.3% in October and pressures may be broadening; tariffs, energy and the AI buildout each explain about a quarter of the overshoot, the rest persistence. She is 'more attentive to the inflation side', sees 'still work to do' before the December meeting and, in the Q&A (press coverage only), floated a measured, step-by-step approach to inflation in the coming months, mirroring last year's gradual cuts; but she still forecasts core PCE moving closer to 2% next year as relative-price shocks fade, tries to look through temporary energy inflation, and says the benefit of further tightening must be weighed against its costs given tighter financial conditions and strained rate-sensitive sectors. Versus her last policy speech in the base (Jan 30, -2.5, wanting to deliver three 2026 cuts to protect a fragile labor market), this is a full reversal of the mandate weighting from employment to inflation and of the near-term bias from cuts to gradual tightening, albeit a cautious one.",
+  "key_quotes": [
+    {
+      "quote": "While the labor market has improved more than I expected this year, our progress on lowering inflation has disappointed.",
+      "context": "Opening framing; followed by 'bringing inflation down remains a priority.'",
+      "dimension": "mandate_weight"
+    },
+    {
+      "quote": "Today, I am seeing signs that inflation pressures are persisting, while labor market conditions appear to be firming. This indicates that there is still work to do to bring inflation closer to 2 percent.",
+      "context": "Closing policy section, ahead of the October PCE and November jobs reports before the December FOMC.",
+      "dimension": "composite_hawk_dove"
+    },
+    {
+      "quote": "Against this backdrop, the benefit of additional policy tightening has to be carefully weighed against its costs for interest-rate-sensitive sectors.",
+      "context": "Policy section; the caveat after noting that financial conditions have tightened.",
+      "dimension": "policy_stance_read"
+    },
+    {
+      "quote": "On risks to the outlook, with the labor market improving since last year, I am more attentive to the inflation side of our mandate.",
+      "context": "Risks section; upside risks from AI supply-chain pressures and energy pass-through.",
+      "dimension": "inflation_conviction"
+    }
+  ],
+  "llm_scores": {
+    "composite_hawk_dove": 2.5,
+    "mandate_weight": 3,
+    "inflation_conviction": 3.5,
+    "labor_concern": 1.5,
+    "policy_stance_read": 2,
+    "near_term_bias": {
+      "direction": "hike",
+      "pace": "gradual"
+    },
+    "theme_flags": [
+      "ai_productivity",
+      "financial_stability",
+      "tariffs",
+      "housing"
+    ]
+  },
+  "drivers": {
+    "oil_war": {
+      "intensity": 2,
+      "push": "hawkish"
+    },
+    "underlying_inflation": {
+      "intensity": 3,
+      "push": "hawkish"
+    },
+    "tariffs": {
+      "intensity": 1,
+      "push": "dovish"
+    },
+    "labor_market": {
+      "intensity": 2,
+      "push": "neutral"
+    },
+    "growth_demand": {
+      "intensity": 2,
+      "push": "hawkish"
+    },
+    "other": {
+      "intensity": 3,
+      "push": "dovish"
+    }
+  },
+  "extractor_model": "claude-opus-5-5",
+  "extracted_at": "2026-12-10T00:00:00Z",
+  "rubric_version": "1.0",
+  "tone_score": {
+    "net_tone": -0.0244,
+    "hawk_hits": 9,
+    "dove_hits": 8,
+    "tokens": 3781
+  }
+}
