@@ -6,7 +6,7 @@
   "url": "https://squawknews.com/news/1051245",
   "source": "squawknews",
   "non_policy": false,
-  "summary": "Press coverage only (SquawkNews live headlines); no official transcript. At a payments discussion at the Atlantic Council, Waller says he supported the 25bp December hike without dissenting because the dot plot sent an appropriately hawkish signal, that the Fed can 'do a few' hikes and see if inflation falls and may have to do more if it does not, and that signalling a lean toward higher rates already delivers the tightening the Fed needs. He reads the November CPI as softer but not where it needs to be, with core inflation little changed, and declines to say whether he expects two or three hikes in 2027. He openly 'differs' with Chair Warsh on communications, arguing the Fed needs the ability to signal to markets 'so they move with you', is relaxed about an AI-driven correction in equities or credit (his concern is regulated banks' exposure) and says rate cuts would not by themselves fix housing affordability. Versus the Nov. 18 CNBC interview (+5.0: 50bp in December or a clear signal of a January hike), the urgency is gone: he accepts the 25bp step plus hawkish dots as the signal he wanted and moves to a gradual multi-hike path, so the score eases to +4.0 while the direction is unchanged.",
+  "summary": "Press coverage only (SquawkNews live headlines, Futu/investingLive summaries); no official transcript. At a payments discussion at the Atlantic Council, Waller says he supported the 25bp December hike without dissenting because the dot plot sent an appropriately hawkish signal, and that 25bp in December plus another 25bp in January would be more effective than a single large hike in December. The Fed can 'do a few' hikes and see if inflation falls, may have to do more if it does not, and should cut only after inflation declines sustainably; cutting now would worsen the cost of living. He reads the November CPI as softer but not where it needs to be, core little changed, declines to say whether he expects two or three hikes in 2027, and sees zero-to-50k monthly job gains as a possible new normal with a stable unemployment rate (low churn is not a monetary-policy problem). He openly 'differs' with Chair Warsh on communications (the Fed must be able to signal to markets 'so they move with you'), confirms he read and deleted a Trump email on rates, is relaxed about an AI-driven correction in equities or credit (his concern is banks' exposure), and says cuts would not by themselves fix housing affordability. Versus the Nov. 18 CNBC interview (+5.0: 50bp in December or a clear signal of a January hike) he got the January signal he asked for and drops the 50bp urgency, so the score eases to +4.5 with an explicit hike-per-meeting path.",
   "key_quotes": [
     {
       "quote": "I supported a 25 bps hike without dissent because the dot plot showed an appropriately hawkish signal.",
@@ -14,8 +14,8 @@
       "dimension": "composite_hawk_dove"
     },
     {
-      "quote": "The Fed can 'do a few' rate hikes and see if inflation falls; if it does not, the Fed may have to do more.",
-      "context": "Q&A on the path ahead",
+      "quote": "Raising rates by 25 basis points in December and another 25 basis points in January next year would be more effective than a large one-time hike in December.",
+      "context": "Futu News flash (translated) of the Q&A",
       "dimension": "composite_hawk_dove"
     },
     {
@@ -30,10 +30,10 @@
     }
   ],
   "llm_scores": {
-    "composite_hawk_dove": 4.0,
+    "composite_hawk_dove": 4.5,
     "mandate_weight": 4.5,
     "inflation_conviction": 4.5,
-    "labor_concern": null,
+    "labor_concern": 1.0,
     "policy_stance_read": null,
     "near_term_bias": {
       "direction": "hike",
@@ -42,7 +42,8 @@
     "theme_flags": [
       "financial_stability",
       "housing",
-      "ai_productivity"
+      "ai_productivity",
+      "fed_independence"
     ]
   },
   "drivers": {
@@ -59,11 +60,11 @@
       "push": "neutral"
     },
     "labor_market": {
-      "intensity": 0,
+      "intensity": 1,
       "push": "neutral"
     },
     "growth_demand": {
-      "intensity": 0,
+      "intensity": 1,
       "push": "neutral"
     },
     "other": {
@@ -75,9 +76,9 @@
   "extracted_at": "2026-12-11T00:00:00Z",
   "rubric_version": "1.0",
   "tone_score": {
-    "net_tone": -0.0533,
+    "net_tone": -0.041,
     "hawk_hits": 0,
     "dove_hits": 1,
-    "tokens": 352
+    "tokens": 595
   }
 }

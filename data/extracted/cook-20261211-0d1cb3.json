@@ -5,34 +5,39 @@
   "date": "2026-12-11",
   "url": "https://www.federalreserve.gov/newsevents/speech/cook20261211a.htm",
   "source": "board",
-  "non_policy": true,
-  "summary": "Financial-stability speech with no monetary-policy content: no read on inflation, the labor market, the stance or the path of rates. As chair of the Board's Committee on Financial Stability, Cook says the financial system remains resilient despite elevated volatility, thanks to strong household and business balance sheets and high bank capital, and highlights AI (valuations, cyber risk, complex financing of the buildout) as the top-cited near-term risk. She announces a new annual Board financial stability conference on May 21, 2027 and a more forward-looking, scenario-based approach alongside the four-channel vulnerabilities framework. Versus the Nov. 20 BCCh conference speech (+4.5, dissent for a hike, waiting has a cost) there is nothing to compare on policy; flagged non-policy so it does not dilute her reaction function.",
+  "non_policy": false,
+  "summary": "Prepared remarks on financial stability (no monetary-policy content) plus a short Q&A covered only by press headlines. In the text, as chair of the Committee on Financial Stability, Cook says the system remains resilient despite elevated volatility (strong household and business balance sheets, high bank capital), flags AI as the top-cited near-term risk and announces a scenario-based approach and a new annual conference (May 21, 2027). In the Q&A she says the Fed's main focus is on inflation, which drove the rate decision, that the Fed has to get inflation under control, and that the labor market is broadly balanced and 'fairly stable', with a hard-to-read payroll signal so she mainly watches the jobless rate. Versus the Nov. 20 BCCh speech (+4.5: dissent for a hike, waiting has a cost, one hike may not suffice) the direction is unchanged but there is no path or call for more, so the score is +3.0 by format rather than a retreat.",
   "key_quotes": [
     {
+      "quote": "FED HAS TO GET INFLATION UNDER CONTROL",
+      "context": "Q&A headline (SquawkNews)",
+      "dimension": "composite_hawk_dove"
+    },
+    {
+      "quote": "FED'S MAIN FOCUS IS ON INFLATION, THAT DROVE DECISION ON RATES",
+      "context": "Q&A headline on the December hike",
+      "dimension": "mandate_weight"
+    },
+    {
+      "quote": "It seems as if the labor market is 'fairly stable'.",
+      "context": "Q&A; payroll signal hard to read, watches the jobless rate",
+      "dimension": "labor_concern"
+    },
+    {
       "quote": "While we are in a period of elevated volatility, the financial system remains resilient.",
-      "context": "Her current assessment of the financial system",
-      "dimension": "composite_hawk_dove"
-    },
-    {
-      "quote": "Essential to this resilience are strong balance sheets among households and businesses and high capital levels across the banking system.",
-      "context": "Sources of resilience",
-      "dimension": "composite_hawk_dove"
-    },
-    {
-      "quote": "For example, in our latest FSR, artificial intelligence (AI) was the top-cited risk mentioned by survey participants.",
-      "context": "Near-term risks section of the FSR",
-      "dimension": "composite_hawk_dove"
+      "context": "Prepared remarks, financial-stability assessment",
+      "dimension": "policy_stance_read"
     }
   ],
   "llm_scores": {
-    "composite_hawk_dove": null,
-    "mandate_weight": null,
-    "inflation_conviction": null,
-    "labor_concern": null,
+    "composite_hawk_dove": 3.0,
+    "mandate_weight": 4.5,
+    "inflation_conviction": 4.0,
+    "labor_concern": 1.0,
     "policy_stance_read": null,
     "near_term_bias": {
-      "direction": "unclear",
-      "pace": "n/a"
+      "direction": "hike",
+      "pace": "data-dependent"
     },
     "theme_flags": [
       "financial_stability",
@@ -45,23 +50,23 @@
       "push": "neutral"
     },
     "underlying_inflation": {
-      "intensity": 0,
-      "push": "neutral"
+      "intensity": 3,
+      "push": "hawkish"
     },
     "tariffs": {
       "intensity": 0,
       "push": "neutral"
     },
     "labor_market": {
-      "intensity": 0,
+      "intensity": 2,
       "push": "neutral"
     },
     "growth_demand": {
-      "intensity": 1,
+      "intensity": 0,
       "push": "neutral"
     },
     "other": {
-      "intensity": 2,
+      "intensity": 1,
       "push": "neutral"
     }
   },
@@ -69,9 +74,9 @@
   "extracted_at": "2026-12-11T00:00:00Z",
   "rubric_version": "1.0",
   "tone_score": {
-    "net_tone": -0.0359,
+    "net_tone": -0.0355,
     "hawk_hits": 1,
     "dove_hits": 2,
-    "tokens": 3112
+    "tokens": 3176
   }
 }
