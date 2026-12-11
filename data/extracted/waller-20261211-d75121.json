@@ -6,7 +6,7 @@
   "url": "https://squawknews.com/news/1051245",
   "source": "squawknews",
   "non_policy": false,
-  "summary": "Press coverage only (SquawkNews live headlines); no official transcript. At a payments discussion at the Atlantic Council, Waller says he supported the 25bp December hike without dissenting because the dot plot sent an appropriately hawkish signal, that the Fed can 'do a few' hikes and see if inflation falls and may have to do more if it does not, and that signalling a lean toward higher rates already delivers the tightening the Fed needs. He reads the November CPI as softer but not where it needs to be, with core inflation little changed, and declines to say whether he expects two or three hikes in 2027. Versus the Nov. 18 CNBC interview (+5.0: 50bp in December or a clear signal of a January hike), the urgency is gone: he accepts the 25bp step plus hawkish dots as the signal he wanted and moves to a gradual multi-hike path, so the score eases to +4.0 while the direction is unchanged.",
+  "summary": "Press coverage only (SquawkNews live headlines); no official transcript. At a payments discussion at the Atlantic Council, Waller says he supported the 25bp December hike without dissenting because the dot plot sent an appropriately hawkish signal, that the Fed can 'do a few' hikes and see if inflation falls and may have to do more if it does not, and that signalling a lean toward higher rates already delivers the tightening the Fed needs. He reads the November CPI as softer but not where it needs to be, with core inflation little changed, and declines to say whether he expects two or three hikes in 2027. He openly 'differs' with Chair Warsh on communications, arguing the Fed needs the ability to signal to markets 'so they move with you', is relaxed about an AI-driven correction in equities or credit (his concern is regulated banks' exposure) and says rate cuts would not by themselves fix housing affordability. Versus the Nov. 18 CNBC interview (+5.0: 50bp in December or a clear signal of a January hike), the urgency is gone: he accepts the 25bp step plus hawkish dots as the signal he wanted and moves to a gradual multi-hike path, so the score eases to +4.0 while the direction is unchanged.",
   "key_quotes": [
     {
       "quote": "I supported a 25 bps hike without dissent because the dot plot showed an appropriately hawkish signal.",
@@ -39,7 +39,11 @@
       "direction": "hike",
       "pace": "gradual"
     },
-    "theme_flags": []
+    "theme_flags": [
+      "financial_stability",
+      "housing",
+      "ai_productivity"
+    ]
   },
   "drivers": {
     "oil_war": {
@@ -71,9 +75,9 @@
   "extracted_at": "2026-12-11T00:00:00Z",
   "rubric_version": "1.0",
   "tone_score": {
-    "net_tone": -0.0671,
+    "net_tone": -0.0533,
     "hawk_hits": 0,
     "dove_hits": 1,
-    "tokens": 222
+    "tokens": 352
   }
 }
