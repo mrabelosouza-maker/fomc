@@ -1,0 +1,77 @@
+{
+  "speech_id": "cook-20261211-0d1cb3",
+  "member_id": "cook",
+  "title": "Continuous Improvement in Financial Stability Analysis (NY)",
+  "date": "2026-12-11",
+  "url": "https://www.federalreserve.gov/newsevents/speech/cook20261211a.htm",
+  "source": "board",
+  "non_policy": true,
+  "summary": "Financial-stability speech with no monetary-policy content: no read on inflation, the labor market, the stance or the path of rates. As chair of the Board's Committee on Financial Stability, Cook says the financial system remains resilient despite elevated volatility, thanks to strong household and business balance sheets and high bank capital, and highlights AI (valuations, cyber risk, complex financing of the buildout) as the top-cited near-term risk. She announces a new annual Board financial stability conference on May 21, 2027 and a more forward-looking, scenario-based approach alongside the four-channel vulnerabilities framework. Versus the Nov. 20 BCCh conference speech (+4.5, dissent for a hike, waiting has a cost) there is nothing to compare on policy; flagged non-policy so it does not dilute her reaction function.",
+  "key_quotes": [
+    {
+      "quote": "While we are in a period of elevated volatility, the financial system remains resilient.",
+      "context": "Her current assessment of the financial system",
+      "dimension": "composite_hawk_dove"
+    },
+    {
+      "quote": "Essential to this resilience are strong balance sheets among households and businesses and high capital levels across the banking system.",
+      "context": "Sources of resilience",
+      "dimension": "composite_hawk_dove"
+    },
+    {
+      "quote": "For example, in our latest FSR, artificial intelligence (AI) was the top-cited risk mentioned by survey participants.",
+      "context": "Near-term risks section of the FSR",
+      "dimension": "composite_hawk_dove"
+    }
+  ],
+  "llm_scores": {
+    "composite_hawk_dove": null,
+    "mandate_weight": null,
+    "inflation_conviction": null,
+    "labor_concern": null,
+    "policy_stance_read": null,
+    "near_term_bias": {
+      "direction": "unclear",
+      "pace": "n/a"
+    },
+    "theme_flags": [
+      "financial_stability",
+      "ai_productivity"
+    ]
+  },
+  "drivers": {
+    "oil_war": {
+      "intensity": 0,
+      "push": "neutral"
+    },
+    "underlying_inflation": {
+      "intensity": 0,
+      "push": "neutral"
+    },
+    "tariffs": {
+      "intensity": 0,
+      "push": "neutral"
+    },
+    "labor_market": {
+      "intensity": 0,
+      "push": "neutral"
+    },
+    "growth_demand": {
+      "intensity": 1,
+      "push": "neutral"
+    },
+    "other": {
+      "intensity": 2,
+      "push": "neutral"
+    }
+  },
+  "extractor_model": "claude-opus-5-5",
+  "extracted_at": "2026-12-11T00:00:00Z",
+  "rubric_version": "1.0",
+  "tone_score": {
+    "net_tone": -0.0359,
+    "hawk_hits": 1,
+    "dove_hits": 2,
+    "tokens": 3112
+  }
+}
