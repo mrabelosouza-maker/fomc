@@ -1,0 +1,82 @@
+{
+  "speech_id": "barkin-20261211-91cfd7",
+  "member_id": "barkin",
+  "title": "JHU Carey Leading with AI (Fireside + Press): Degree of Further Tightening a Judgment Call",
+  "date": "2026-12-11",
+  "url": "https://squawknews.com/news/1050544",
+  "source": "squawknews",
+  "non_policy": false,
+  "summary": "Press coverage only (SquawkNews live headlines); no official transcript. In a fireside chat at a Johns Hopkins Carey AI conference Barkin describes an economy kept growing by consumption and the AI investment boom, an 'odd' but balanced labor market with a non-growing workforce, and little reason for consumers to pull back while jobs stay healthy. To reporters afterwards he says the degree of further tightening remains a judgment call, businesses face broad-based price pressures they are determined to pass along with a significant impact on prices expected in Q1, and nothing in the equity sell-off argues against Wednesday's hike; he does not see broad overheating, inflation expectations have not moved higher, and softer demand would help lower inflation. Versus the Nov. 9 Greer speech (+3.0) the score is unchanged: he explicitly presumes further tightening (absent on Nov. 9) and defends the hike against the market sell-off, but keeps the two-sided caveats (no broad overheating, anchored expectations).",
+  "key_quotes": [
+    {
+      "quote": "The degree of further tightening remains a judgment call as officials assess sources of inflation, impact of demand.",
+      "context": "Remarks to reporters after the fireside chat",
+      "dimension": "composite_hawk_dove"
+    },
+    {
+      "quote": "Businesses Experiencing Broad-Based Price Pressures And Determined To Pass Them Along",
+      "context": "Remarks to reporters; he expects a significant impact on prices in Q1",
+      "dimension": "inflation_conviction"
+    },
+    {
+      "quote": "nothing yet in stock or other market action to argue against Wednesday's rate hike",
+      "context": "On the equity sell-off and financial conditions",
+      "dimension": "composite_hawk_dove"
+    },
+    {
+      "quote": "I do not see broad overheating in the economy right now, but demand and consumption are strong on a broad basis.",
+      "context": "Remarks to reporters",
+      "dimension": "mandate_weight"
+    }
+  ],
+  "llm_scores": {
+    "composite_hawk_dove": 3.0,
+    "mandate_weight": 3.5,
+    "inflation_conviction": 4.0,
+    "labor_concern": 1.0,
+    "policy_stance_read": null,
+    "near_term_bias": {
+      "direction": "hike",
+      "pace": "gradual"
+    },
+    "theme_flags": [
+      "ai_productivity",
+      "financial_stability"
+    ]
+  },
+  "drivers": {
+    "oil_war": {
+      "intensity": 0,
+      "push": "neutral"
+    },
+    "underlying_inflation": {
+      "intensity": 3,
+      "push": "hawkish"
+    },
+    "tariffs": {
+      "intensity": 0,
+      "push": "neutral"
+    },
+    "labor_market": {
+      "intensity": 2,
+      "push": "neutral"
+    },
+    "growth_demand": {
+      "intensity": 2,
+      "push": "hawkish"
+    },
+    "other": {
+      "intensity": 2,
+      "push": "neutral"
+    }
+  },
+  "extractor_model": "claude-opus-5-5",
+  "extracted_at": "2026-12-11T00:00:00Z",
+  "rubric_version": "1.0",
+  "tone_score": {
+    "net_tone": 0.0267,
+    "hawk_hits": 3,
+    "dove_hits": 0,
+    "tokens": 351
+  }
+}
