@@ -1,0 +1,79 @@
+{
+  "speech_id": "waller-20261211-d75121",
+  "member_id": "waller",
+  "title": "Atlantic Council Transatlantic Forum (Q&A): A Few Hikes, More If Inflation Does Not Fall",
+  "date": "2026-12-11",
+  "url": "https://squawknews.com/news/1051245",
+  "source": "squawknews",
+  "non_policy": false,
+  "summary": "Press coverage only (SquawkNews live headlines); no official transcript. At a payments discussion at the Atlantic Council, Waller says he supported the 25bp December hike without dissenting because the dot plot sent an appropriately hawkish signal, that the Fed can 'do a few' hikes and see if inflation falls and may have to do more if it does not, and that signalling a lean toward higher rates already delivers the tightening the Fed needs. He reads the November CPI as softer but not where it needs to be, with core inflation little changed, and declines to say whether he expects two or three hikes in 2027. Versus the Nov. 18 CNBC interview (+5.0: 50bp in December or a clear signal of a January hike), the urgency is gone: he accepts the 25bp step plus hawkish dots as the signal he wanted and moves to a gradual multi-hike path, so the score eases to +4.0 while the direction is unchanged.",
+  "key_quotes": [
+    {
+      "quote": "I supported a 25 bps hike without dissent because the dot plot showed an appropriately hawkish signal.",
+      "context": "Explaining why he did not dissent for 50bp at the Dec. 8-9 meeting",
+      "dimension": "composite_hawk_dove"
+    },
+    {
+      "quote": "The Fed can 'do a few' rate hikes and see if inflation falls; if it does not, the Fed may have to do more.",
+      "context": "Q&A on the path ahead",
+      "dimension": "composite_hawk_dove"
+    },
+    {
+      "quote": "Core Inflation Has Not Changed Much And Is Still Not Getting Where The Fed Needs It To Be",
+      "context": "On the November CPI ('softer but not where it needs to be')",
+      "dimension": "inflation_conviction"
+    },
+    {
+      "quote": "As long as the Fed is signalling to markets it is leaning towards higher rates, it will have the impact the Fed needs; shows communications helps.",
+      "context": "On forward guidance doing part of the tightening",
+      "dimension": "policy_stance_read"
+    }
+  ],
+  "llm_scores": {
+    "composite_hawk_dove": 4.0,
+    "mandate_weight": 4.5,
+    "inflation_conviction": 4.5,
+    "labor_concern": null,
+    "policy_stance_read": null,
+    "near_term_bias": {
+      "direction": "hike",
+      "pace": "gradual"
+    },
+    "theme_flags": []
+  },
+  "drivers": {
+    "oil_war": {
+      "intensity": 0,
+      "push": "neutral"
+    },
+    "underlying_inflation": {
+      "intensity": 3,
+      "push": "hawkish"
+    },
+    "tariffs": {
+      "intensity": 0,
+      "push": "neutral"
+    },
+    "labor_market": {
+      "intensity": 0,
+      "push": "neutral"
+    },
+    "growth_demand": {
+      "intensity": 0,
+      "push": "neutral"
+    },
+    "other": {
+      "intensity": 2,
+      "push": "hawkish"
+    }
+  },
+  "extractor_model": "claude-opus-5-5",
+  "extracted_at": "2026-12-11T00:00:00Z",
+  "rubric_version": "1.0",
+  "tone_score": {
+    "net_tone": -0.0671,
+    "hawk_hits": 0,
+    "dove_hits": 1,
+    "tokens": 222
+  }
+}
