@@ -4,9 +4,9 @@
   "title": "Chicago Fed Economic Outlook Symposium (Q&A): Inflation Stalled, Shifting to Demand Overheating",
   "date": "2026-12-11",
   "url": "https://www.fxstreet.com/news/feds-goolsbee-inflation-at-best-stalled-out-maybe-going-wrong-way-202612111459",
-  "source": "reuters",
+  "source": "reuters, squawknews",
   "non_policy": false,
-  "summary": "Press coverage only (Reuters headlines via FXStreet, plus Jinshi and ChainCatcher summaries); no official transcript. In a moderated Q&A at the Chicago Fed's Economic Outlook Symposium, Goolsbee says he supported the December hike, that growth is solid and the job market stable, but inflation 'at best has stalled out, maybe going the wrong way', with earlier benign prints a temporary blip and the Fed possibly already late. His diagnosis shifts: the factors that were supposed to fade quickly have not, and services inflation now shows a move from supply-shock-driven to excess-demand overheating, with AI/data-center hype risking overheating today and data-center-driven inflation possibly spreading. Versus the Nov. 19 press call (+3.5, 'everything on the table', steepness of the path set by inflation), the score is unchanged, but the argument hardens from a conditional reaction to a demand-overheating diagnosis, which removes the case for looking through the shock; no explicit path for further hikes in the available quotes.",
+  "summary": "Press coverage only (Reuters headlines via FXStreet and SquawkNews, plus Jinshi and ChainCatcher summaries); no official transcript. In a moderated Q&A at the Chicago Fed's Economic Outlook Symposium, Goolsbee says he supported the December hike, that growth is solid and the job market 'pretty strong', but inflation 'at best has stalled out, maybe going the wrong way', the Fed 'has to act and re-establish credibility', and it may need to get more aggressive if inflation worsens. His diagnosis shifts toward demand: services inflation shows a move from supply-shock-driven to excess-demand overheating and data-center inflation is starting to spread, although he says it is 'not obvious that we are overheated' overall. Versus the Nov. 19 press call (+3.5, 'everything on the table'), the score is unchanged: the argument hardens (credibility, demand rather than supply), but the call for more aggressiveness stays conditional on inflation worsening.",
   "key_quotes": [
     {
       "quote": "Inflation at best has stalled out, maybe going the wrong way.",
@@ -19,14 +19,14 @@
       "dimension": "composite_hawk_dove"
     },
     {
-      "quote": "Each of the things that had been driving up inflation rate were supposed to go away quickly, but haven't.",
-      "context": "Reuters headline on tariffs/energy-type drivers persisting",
-      "dimension": "inflation_conviction"
-    },
-    {
       "quote": "The more hype there is about the future, the more likely the current economy is to overheat.",
       "context": "Jinshi summary, on AI investment and data centers",
       "dimension": "mandate_weight"
+    },
+    {
+      "quote": "Fed's Goolsbee Says The Fed Has To Act And Re-establish Credibility",
+      "context": "SquawkNews headline (paraphrase of his remark), 15:06 UTC",
+      "dimension": "composite_hawk_dove"
     }
   ],
   "llm_scores": {
@@ -61,7 +61,7 @@
       "push": "neutral"
     },
     "growth_demand": {
-      "intensity": 3,
+      "intensity": 2,
       "push": "hawkish"
     },
     "other": {
@@ -73,9 +73,9 @@
   "extracted_at": "2026-12-11T00:00:00Z",
   "rubric_version": "1.0",
   "tone_score": {
-    "net_tone": 0.1361,
+    "net_tone": 0.1283,
     "hawk_hits": 2,
     "dove_hits": 0,
-    "tokens": 486
+    "tokens": 547
   }
 }
