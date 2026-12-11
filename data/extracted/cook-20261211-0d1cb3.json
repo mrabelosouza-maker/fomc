@@ -6,11 +6,11 @@
   "url": "https://www.federalreserve.gov/newsevents/speech/cook20261211a.htm",
   "source": "board",
   "non_policy": false,
-  "summary": "Prepared remarks on financial stability (no monetary-policy content) plus a short Q&A covered only by press headlines. In the text, as chair of the Committee on Financial Stability, Cook says the system remains resilient despite elevated volatility (strong household and business balance sheets, high bank capital), flags AI as the top-cited near-term risk and announces a scenario-based approach and a new annual conference (May 21, 2027). In the Q&A she says the Fed's main focus is on inflation, which drove the rate decision, that the Fed has to get inflation under control, and that the labor market is broadly balanced and 'fairly stable', with a hard-to-read payroll signal so she mainly watches the jobless rate. Her biggest fear is inflation expectations becoming unanchored, though she does not see that in the US so far, and she is very aware of how policy changes affect financial conditions. Versus the Nov. 20 BCCh speech (+4.5: dissent for a hike, waiting has a cost, one hike may not suffice) the direction is unchanged but there is no path or call for more, so the score is +3.0 by format rather than a retreat.",
+  "summary": "Prepared remarks on financial stability (no monetary-policy content) plus a short Q&A covered only by press headlines. In the text, as chair of the Committee on Financial Stability, Cook says the system remains resilient despite elevated volatility (strong household and business balance sheets, high bank capital), flags AI as the top-cited near-term risk and announces a scenario-based approach and a new annual conference (May 21, 2027). In the Q&A she says the Fed's rate hikes so far have not been 'enough' and that at least two or three more hikes are in order; the Fed's main focus is on inflation, which drove the rate decision, that the Fed has to get inflation under control, and that the labor market is broadly balanced and 'fairly stable', with a hard-to-read payroll signal so she mainly watches the jobless rate. Her biggest fear is inflation expectations becoming unanchored, though she does not see that in the US so far, and she is very aware of how policy changes affect financial conditions. Versus the Nov. 20 BCCh speech (+4.5: dissent for a hike, waiting has a cost, one hike may not suffice) the message is consistent: she now quantifies the shortfall as at least two or three more hikes, but without the urgency of a dissent, so the score is +4.0.",
   "key_quotes": [
     {
-      "quote": "FED HAS TO GET INFLATION UNDER CONTROL",
-      "context": "Q&A headline (SquawkNews)",
+      "quote": "At least two or three more hikes are in order.",
+      "context": "Q&A headline, after saying hikes so far have not been 'enough'",
       "dimension": "composite_hawk_dove"
     },
     {
@@ -24,20 +24,20 @@
       "dimension": "labor_concern"
     },
     {
-      "quote": "While we are in a period of elevated volatility, the financial system remains resilient.",
-      "context": "Prepared remarks, financial-stability assessment",
+      "quote": "FED RATE HIKES SO FAR HAVE NOT BEEN 'ENOUGH'",
+      "context": "Q&A headline",
       "dimension": "policy_stance_read"
     }
   ],
   "llm_scores": {
-    "composite_hawk_dove": 3.0,
+    "composite_hawk_dove": 4.0,
     "mandate_weight": 4.5,
-    "inflation_conviction": 4.0,
+    "inflation_conviction": 4.5,
     "labor_concern": 1.0,
-    "policy_stance_read": null,
+    "policy_stance_read": 1.0,
     "near_term_bias": {
       "direction": "hike",
-      "pace": "data-dependent"
+      "pace": "gradual"
     },
     "theme_flags": [
       "financial_stability",
@@ -66,17 +66,17 @@
       "push": "neutral"
     },
     "other": {
-      "intensity": 1,
-      "push": "neutral"
+      "intensity": 2,
+      "push": "hawkish"
     }
   },
   "extractor_model": "claude-opus-5-5",
   "extracted_at": "2026-12-11T00:00:00Z",
   "rubric_version": "1.0",
   "tone_score": {
-    "net_tone": -0.0352,
+    "net_tone": -0.0351,
     "hawk_hits": 1,
     "dove_hits": 2,
-    "tokens": 3224
+    "tokens": 3247
   }
 }
