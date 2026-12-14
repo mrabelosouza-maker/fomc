@@ -1,0 +1,77 @@
+{
+  "speech_id": "kashkari-20261213-8fe24b",
+  "member_id": "kashkari",
+  "title": "Face the Nation (CBS): Inflation Still Way Too High, Committed to Bring It Down",
+  "date": "2026-12-13",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-13/fed-s-kashkari-says-officials-will-work-to-bring-down-inflation",
+  "source": "press coverage: Bloomberg + Valor + CNN Brasil (CBS 'Face the Nation', 2026-12-13)",
+  "non_policy": false,
+  "summary": "TV interview on CBS's 'Face the Nation' the weekend after the Fed's December hike (its second of the year). Kashkari is forceful and direct: 'inflation is still way too high', the Fed has a job to do and 'we're going to do it', and the unanimous September and December hikes demonstrate the committee's resolve to bring price pressures down. He endorses the just-delivered hike as his own message rather than outsourcing the path to market pricing, as he did on Nov 18. On AI he pushes back on bubble fears: there may be short-term misallocation in the build-out, but the technology is proving useful and in the long run is a boost to the US economy, not a complete bubble. Versus Nov 18 (+3.0, path left to markets) the view is unchanged but stated more assertively and now anchored to a hike already delivered, so the score nudges up; still below his Aug 5 CNBC call (+4.5) because he gives no explicit count of further hikes of his own.",
+  "key_quotes": [
+    {
+      "quote": "The bottom line is inflation is still way too high",
+      "context": "Opening line on CBS Face the Nation; his read of the inflation problem.",
+      "dimension": "inflation_conviction"
+    },
+    {
+      "quote": "we have our jobs to do and we're going to do it",
+      "context": "Right after saying Americans are paying the price of inflation; frames continued action as the mandate.",
+      "dimension": "composite_hawk_dove"
+    },
+    {
+      "quote": "a longo prazo, a IA ser\u00e1 um impulso para a economia dos Estados Unidos",
+      "context": "Portuguese coverage (CNN Brasil) of his answer on whether AI is a dot-com-style bubble; constructive on growth, dismisses bubble risk.",
+      "dimension": "growth_demand"
+    }
+  ],
+  "llm_scores": {
+    "composite_hawk_dove": 3.5,
+    "mandate_weight": 4.0,
+    "inflation_conviction": 4.0,
+    "labor_concern": 0.5,
+    "policy_stance_read": null,
+    "near_term_bias": {
+      "direction": "hike",
+      "pace": "data-dependent"
+    },
+    "theme_flags": [
+      "ai_productivity",
+      "financial_stability"
+    ]
+  },
+  "drivers": {
+    "oil_war": {
+      "intensity": 0,
+      "push": "neutral"
+    },
+    "underlying_inflation": {
+      "intensity": 3,
+      "push": "hawkish"
+    },
+    "tariffs": {
+      "intensity": 0,
+      "push": "neutral"
+    },
+    "labor_market": {
+      "intensity": 1,
+      "push": "neutral"
+    },
+    "growth_demand": {
+      "intensity": 2,
+      "push": "hawkish"
+    },
+    "other": {
+      "intensity": 2,
+      "push": "neutral"
+    }
+  },
+  "extractor_model": "claude-opus-4-8",
+  "extracted_at": "2026-12-14T00:00:00Z",
+  "rubric_version": "1.0",
+  "tone_score": {
+    "net_tone": 0.0,
+    "hawk_hits": 0,
+    "dove_hits": 0,
+    "tokens": 692
+  }
+}
