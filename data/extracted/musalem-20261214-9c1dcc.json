@@ -6,7 +6,7 @@
   "url": "https://www.newsquawk.com/headlines/feds-musalem-2028-voter-hawk-says-the-economy-is-strong-and-the-labour-market-is-balanced-talking-on-cnbc",
   "source": "press coverage: Newsquawk headline bullets (CNBC 'Squawk Box', 2026-12-14)",
   "non_policy": false,
-  "summary": "Live CNBC interview, his first remarks after the December hike, known only through Newsquawk's paraphrased bullets. Musalem keeps the same tightening call: the September and December hikes were about removing accommodation, the Fed 'still has to remove more accommodation' with 'a few more increases through the Spring', because accommodative policy is itself feeding inflation and financial conditions are not restrictive. Core inflation near 3.5% and broad-based, an economy growing at or above potential on AI-driven demand and a balanced labor market mean the economy can absorb more hikes. Versus Nov 17 (+4.5: 'several' increases before spring, framed as urgent) the path is essentially the same net of the hike just delivered, but the language is more gradual and he gives a longer horizon (inflation back to target in the second half of 2028), so the score eases half a point; the gap is within noise and reflects the paraphrased, press-only coverage, not a retreat.",
+  "summary": "Live CNBC interview, his first remarks after the December hike, known only through Newsquawk's paraphrased bullets. Musalem keeps the same tightening call: the September and December hikes were about removing accommodation, the Fed 'still has to remove more accommodation' with 'a few more increases through the Spring', because accommodative policy is itself feeding inflation and financial conditions are not restrictive. Core inflation near 3.5% and broad-based, an economy growing at or above potential on AI-driven demand and a balanced labor market mean the economy can absorb more hikes. Versus Nov 17 ('several' increases before spring, framed as urgent) the call is unchanged net of the hike just delivered; the language is more gradual and he gives a longer horizon (inflation back to target in the second half of 2028), but that nuance is within noise and the press-only, paraphrased coverage, so the score is held at +4.5.",
   "key_quotes": [
     {
       "quote": "The Fed needs to do more work with a few more increases through the Spring.",
@@ -30,9 +30,9 @@
     }
   ],
   "llm_scores": {
-    "composite_hawk_dove": 4.0,
+    "composite_hawk_dove": 4.5,
     "mandate_weight": 4.5,
-    "inflation_conviction": 4.5,
+    "inflation_conviction": 5.0,
     "labor_concern": 0.5,
     "policy_stance_read": 0.5,
     "near_term_bias": {
