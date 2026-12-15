@@ -4,9 +4,9 @@
   "title": "GIC College of Central Bankers Symposium: Some Further Tightening Likely Appropriate Next Year",
   "date": "2026-12-15",
   "url": "https://www.newyorkfed.org/",
-  "source": "newyorkfed",
+  "source": "newyorkfed + press coverage of Q&A (GazeWire)",
   "non_policy": false,
-  "summary": "A week after the December hike to 4-4.25 percent, Williams turns the plural 'actions over time' of Nov. 23 into an explicit forecast assumption: his outlook is built on 'some further tightening of the stance of policy' likely being appropriate next year, with inflation (now 3-3/4 percent) only reaching 2 percent in 2029. The diagnosis hardens: inflation is 'much too high', the underlying trends are not yet moving in the desired direction while the economy is if anything strengthening, and AI-related pricing pressures 'have now clearly become a persistent driver of inflation'; newly announced tariffs are framed as an additional goods-price impulse that policy must keep from spilling over, rather than as a fading effect to look through. Growth (2-3/4 to 3 percent this year, 2-1/2 next) and a solid labor market heading to 3-3/4 percent unemployment remove any employment-side case for patience, with risks to both broadly balanced versus upside risks to inflation. The same reassurances remain (wages consistent with 2 percent, a labor market broadly in balance, well-anchored and falling short-term expectations, energy and tariff effects eventually abating), and the next move is pushed to 'next year' with no urgency, so this is a gradual-tightening base case rather than a call for an immediate move.",
+  "summary": "A week after the December hike to 4-4.25 percent, Williams turns the plural 'actions over time' of Nov. 23 into an explicit forecast assumption: his outlook is built on 'some further tightening of the stance of policy' likely being appropriate next year, with inflation (now 3-3/4 percent) only reaching 2 percent in 2029. The diagnosis hardens: inflation is 'much too high', the underlying trends are not yet moving in the desired direction while the economy is if anything strengthening, and AI-related pricing pressures 'have now clearly become a persistent driver of inflation'; newly announced tariffs are framed as an additional goods-price impulse that policy must keep from spilling over, rather than as a fading effect to look through. Growth (2-3/4 to 3 percent this year, 2-1/2 next) and a solid labor market heading to 3-3/4 percent unemployment remove any employment-side case for patience, with risks to both broadly balanced versus upside risks to inflation. The same reassurances remain (wages consistent with 2 percent, a labor market broadly in balance, well-anchored and falling short-term expectations, energy and tariff effects eventually abating), and the next move is pushed to 'next year' with no urgency, so this is a gradual-tightening base case rather than a call for an immediate move. In the Q&A (press coverage only, GazeWire), he declined to give forward guidance on the rate path, saying policy will respond to incoming data, which is consistent with the undated 'next year' in the text rather than a retreat from it; he added that supply shocks now pass through the economy more slowly than previously thought, so policy must contain their knock-on effects rather than accommodate them, put the natural rate of unemployment a little under 4 percent (so his 3-3/4 percent forecast sits below it), and described the flat labor force as a structural break that leaves breakeven payroll growth unclear in a labor market he still sees as stable.",
   "key_quotes": [
     {
       "quote": "My outlook is based on an assumption that some further tightening of the stance of policy will likely be appropriate next year to support the achievement of our dual mandate goals.",
@@ -47,7 +47,7 @@
   "drivers": {
     "oil_war": {
       "intensity": 2,
-      "push": "neutral"
+      "push": "hawkish"
     },
     "underlying_inflation": {
       "intensity": 3,
@@ -74,9 +74,9 @@
   "extracted_at": "2026-12-15T00:00:00Z",
   "rubric_version": "1.0",
   "tone_score": {
-    "net_tone": 0.0884,
+    "net_tone": 0.055,
     "hawk_hits": 5,
-    "dove_hits": 2,
-    "tokens": 1567
+    "dove_hits": 3,
+    "tokens": 2063
   }
 }
