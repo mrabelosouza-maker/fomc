@@ -1,0 +1,79 @@
+{
+  "speech_id": "hammack-20261217-c7c743",
+  "member_id": "hammack",
+  "title": "LinkedIn post: Watching for an Inflationary Mindset, Expects a Few More Hikes in 2027",
+  "date": "2026-12-17",
+  "url": "https://www.linkedin.com/",
+  "source": "cleveland",
+  "non_policy": false,
+  "summary": "In a LinkedIn post summarizing a recent WEWS-TV Cleveland interview, Hammack says she supported the FOMC's rate increase last week and, based on what she sees today, expects the Committee will need to raise rates 'a few more times in 2027' to reach the target in a timely manner, preferring smaller increases put in place slowly and steadily. Her central concern is whether an inflationary mindset is taking hold: inflation is broad-based and persistently elevated, driven by both supply and demand, and the demand-side part requires restrictive policy; she cites Fourth District anecdotes of firms pre-emptively raising prices, workers expecting everything to keep rising and job candidates demanding more pay. Versus the Nov. 16 Bloomberg TV interview (+4.0), the call is the same one carried forward past the December hike (successive small hikes, now explicitly several more in 2027); the labor market is described only as stable, dropping November's 'emerging tightening' point, while the expectations/mindset argument moves to the center. Score stays at +4.0: a short social-media post with no new hardening or softening of the path.",
+  "key_quotes": [
+    {
+      "quote": "Bringing inflation down is my top priority, which is why I supported the FOMC's decision to raise rates at our meeting last week.",
+      "context": "Endorses the December hike; inflation as the binding side of the mandate.",
+      "dimension": "mandate_weight"
+    },
+    {
+      "quote": "It's also why, based on what I see today, I expect the Committee will need to raise rates a few more times in 2027 to reach our target in a timely manner.",
+      "context": "Base case of several more hikes next year.",
+      "dimension": "composite_hawk_dove"
+    },
+    {
+      "quote": "Supply-side issues often tend to be self-correcting, but demand-side issues require restrictive policy to bring inflation back down.",
+      "context": "Why restriction is still needed: the demand-driven part of inflation.",
+      "dimension": "policy_stance_read"
+    },
+    {
+      "quote": "So, every day inflation remains elevated, the risk of this mindset taking hold grows.",
+      "context": "Inflationary-mindset / expectations risk, backed by Fourth District anecdotes.",
+      "dimension": "inflation_conviction"
+    }
+  ],
+  "llm_scores": {
+    "composite_hawk_dove": 4.0,
+    "mandate_weight": 4.5,
+    "inflation_conviction": 4.5,
+    "labor_concern": 0.5,
+    "policy_stance_read": 1.0,
+    "near_term_bias": {
+      "direction": "hike",
+      "pace": "gradual"
+    },
+    "theme_flags": []
+  },
+  "drivers": {
+    "oil_war": {
+      "intensity": 1,
+      "push": "neutral"
+    },
+    "underlying_inflation": {
+      "intensity": 3,
+      "push": "hawkish"
+    },
+    "tariffs": {
+      "intensity": 0,
+      "push": "neutral"
+    },
+    "labor_market": {
+      "intensity": 1,
+      "push": "neutral"
+    },
+    "growth_demand": {
+      "intensity": 2,
+      "push": "hawkish"
+    },
+    "other": {
+      "intensity": 1,
+      "push": "neutral"
+    }
+  },
+  "extractor_model": "claude-opus-5-5",
+  "extracted_at": "2026-12-17T00:00:00Z",
+  "rubric_version": "1.0",
+  "tone_score": {
+    "net_tone": 0.0481,
+    "hawk_hits": 1,
+    "dove_hits": 0,
+    "tokens": 433
+  }
+}
