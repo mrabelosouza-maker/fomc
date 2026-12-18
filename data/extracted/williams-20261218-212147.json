@@ -1,0 +1,81 @@
+{
+  "speech_id": "williams-20261218-212147",
+  "member_id": "williams",
+  "title": "CNBC Interview: AI Demand Shock Means Policy Must Be More Restrictive",
+  "date": "2026-12-18",
+  "url": "https://www.newsquawk.com/headlines/feds-williams-voter-says-we-are-seeing-more-demand-factors-hitting-inflation-via-cnbc-interview",
+  "source": "cnbc (press coverage only: Newsquawk summary)",
+  "non_policy": false,
+  "summary": "Three days after his GIC speech, Williams repeats the same policy call on CNBC: his current outlook 'does imply higher rates', and monetary policy needs to be more restrictive to balance activity. What sharpens is the diagnosis: he reframes the inflation problem as a demand problem, saying the 'new thing' is demand factors and that AI-related investment has generated a significant and more persistent demand shock, while energy and tariffs are now expected to ease and help cool inflation rather than being supply shocks to contain. Growth is seen at about 2.5 percent next year, he does not read markets as signalling recession fears, and he flags that the AI investment outlook is highly uncertain and volatile; there is no new timing or pace signal and no comment on the labor market. Coverage is a Newsquawk summary only (paraphrased lines, no transcript), so the score rests on a handful of headlines; the call is unchanged from Dec. 15, so the score is kept at +3.5.",
+  "key_quotes": [
+    {
+      "quote": "Current outlook does imply higher rates.",
+      "context": "Newsquawk paraphrase of the CNBC interview; restates the Dec. 15 'some further tightening next year' base case.",
+      "dimension": "composite_hawk_dove"
+    },
+    {
+      "quote": "Monetary policy needs to be more restrictive to balance activity.",
+      "context": "Newsquawk paraphrase; implies the current stance is not yet restrictive enough given demand.",
+      "dimension": "policy_stance_read"
+    },
+    {
+      "quote": "AI related investment has generated a significant and more persistent demand shock.",
+      "context": "Newsquawk paraphrase; inflation pressure now attributed to demand, not supply.",
+      "dimension": "inflation_conviction"
+    },
+    {
+      "quote": "Expects easing energy and tariff factors will help cool inflation.",
+      "context": "Newsquawk paraphrase; energy and tariffs now framed as fading, disinflationary factors.",
+      "dimension": "mandate_weight"
+    }
+  ],
+  "llm_scores": {
+    "composite_hawk_dove": 3.5,
+    "mandate_weight": 3.5,
+    "inflation_conviction": 3.0,
+    "labor_concern": null,
+    "policy_stance_read": 1.0,
+    "near_term_bias": {
+      "direction": "hike",
+      "pace": "gradual"
+    },
+    "theme_flags": [
+      "ai_productivity"
+    ]
+  },
+  "drivers": {
+    "oil_war": {
+      "intensity": 1,
+      "push": "dovish"
+    },
+    "underlying_inflation": {
+      "intensity": 2,
+      "push": "hawkish"
+    },
+    "tariffs": {
+      "intensity": 1,
+      "push": "dovish"
+    },
+    "labor_market": {
+      "intensity": 0,
+      "push": "neutral"
+    },
+    "growth_demand": {
+      "intensity": 3,
+      "push": "hawkish"
+    },
+    "other": {
+      "intensity": 1,
+      "push": "neutral"
+    }
+  },
+  "extractor_model": "claude-opus-5-5",
+  "extracted_at": "2026-12-18T00:00:00Z",
+  "rubric_version": "1.0",
+  "tone_score": {
+    "net_tone": 0.0,
+    "hawk_hits": 2,
+    "dove_hits": 2,
+    "tokens": 195
+  }
+}
